@@ -26,6 +26,8 @@ Default command would look like this:
 
 python Tama_collapse.py -s mapped_reads.sam -f genome.fa -p prefix -x capped
 
+#####################################################################################################################
+
 Detail explanation of optional arguments:
 
   -x X        Capped flag: capped or no_cap
@@ -58,3 +60,9 @@ The Exon/Splice junction threshold is the amount of tolerance for the splice jun
   -z Z        3 prime threshold (default 10)
 
 The 3 prime threshold is the amount of tolerance for the 3' end of the transcript for grouping reads to be collapsed.
+
+
+#####################################################################################################################
+
+Outputs:
+
