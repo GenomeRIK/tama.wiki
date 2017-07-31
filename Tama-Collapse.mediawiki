@@ -64,11 +64,10 @@ The 3 prime threshold is the amount of tolerance for the 3' end of the transcrip
 Outputs:
 
   prefix.bed
-  prefix_cluster.txt
+  prefix_read.txt
   prefix_polya.txt
-  prefix_rtswitch.txt
   prefix_strand_check.txt
-  prefix_trans_cluster.bed
+  prefix_trans_read.bed
   prefix_trans_report.txt
   prefix_varcov.txt
   prefix_variants.txt
@@ -79,10 +78,59 @@ Detail explanation:
 
 This is a bed12 format file containing the final collapsed version of your transcriptome. 
 
-  prefix_cluster.txt
+  prefix_read.txt
 
 This file contains information for each pre-collapsed read. 
 Format as follows:
   read_id mapped_flag     accept_flag     percent_coverage        percent_identity        error_line<h;s;i;d;m>   length  cigar
   15_25_c195936/1/485     forward_strand  discarded       50.52   50.1    240;0;1;0;1     485     240H42M12896N65M1I137M
+
+
+
+  prefix_polya.txt
+
+This file contains the reads with potential poly A truncation.
+The format is as follows:
+
+  cluster_id      trans_id        strand  a_percent       a_count sequence
+  15_25_c10327/1/1176     G60.1   -       85.0    17      TAAAAAAAATCAAAAAAAAA
+
+
+  prefix_strand_check.txt
+
+This file shows instances where the sam flag strand information contrasted the GMAP strand information.
+Format as follows:
+
+  read_id scaff_name      start_pos       cigar   strands
+  15_25_c122605/5/833     1       81276   8S825M  +-
+
+
+  prefix_trans_read.bed
+
+This file uses bed12 format to show the bed file for each pre-collapsed read.
+
+  prefix_trans_report.txt
+
+This file contains collapsing information for each transcript.
+Format as follows:
+
+  transcript_id   num_clusters    high_coverage   low_coverage    high_quality_percent    low_quality_percent     start_wobble_list       end_wobble_list
+  G1.1    1       99.83   99.83   95.43   95.43   0       0
+
+  prefix_varcov.txt
+
+This file contains the coverage information for each variant detected.
+Format as follows:
+
+  positions       overlap_clusters
+  1_117276,1_117295       15_25_c205247/3/1197,1_14_c115955/1/1379,1_14_c126599/1/1419,1_14_c16580/3/1270,1_14_c80976/2/2080
+
+  prefix_variants.txt
+
+This file contains the variants called.
+Format as follows:
+
+  scaffold        position        type    alt_allele      count   cov_count       cluster_list
+  1       95526   M       C       6       6       15_25_c79384/2/691,15_25_c28659/2/1191,1_14_c66511/2/1198,1_14_c44191/1/1461,1_14_c60980/2/1887,1_14_c76490/1/1662
+
 
