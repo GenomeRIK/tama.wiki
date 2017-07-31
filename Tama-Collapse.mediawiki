@@ -26,7 +26,6 @@ Default command would look like this:
 
 python Tama_collapse.py -s mapped_reads.sam -f genome.fa -p prefix -x capped
 
-#####################################################################################################################
 
 Detail explanation of optional arguments:
 
@@ -62,7 +61,18 @@ The Exon/Splice junction threshold is the amount of tolerance for the splice jun
 The 3 prime threshold is the amount of tolerance for the 3' end of the transcript for grouping reads to be collapsed.
 
 
-#####################################################################################################################
-
 Outputs:
+
+  prefix.bed
+  prefix_cluster.txt
+  prefix_polya.txt
+  prefix_rtswitch.txt
+  prefix_strand_check.txt
+  prefix_trans_cluster.bed
+  prefix_trans_report.txt
+  prefix_varcov.txt
+  prefix_variants.txt
+
+
+
 
