@@ -74,11 +74,11 @@ Outputs:
 
 Detail explanation:
 
-  prefix.bed
+prefix.bed
 
 This is a bed12 format file containing the final collapsed version of your transcriptome. 
 
-  prefix_read.txt
+prefix_read.txt
 
 This file contains information for each pre-collapsed read. 
 Format as follows:
@@ -87,7 +87,7 @@ Format as follows:
 
 
 
-  prefix_polya.txt
+prefix_polya.txt
 
 This file contains the reads with potential poly A truncation.
 The format is as follows:
@@ -96,7 +96,7 @@ The format is as follows:
   15_25_c10327/1/1176     G60.1   -       85.0    17      TAAAAAAAATCAAAAAAAAA
 
 
-  prefix_strand_check.txt
+prefix_strand_check.txt
 
 This file shows instances where the sam flag strand information contrasted the GMAP strand information.
 Format as follows:
@@ -105,11 +105,11 @@ Format as follows:
   15_25_c122605/5/833     1       81276   8S825M  +-
 
 
-  prefix_trans_read.bed
+prefix_trans_read.bed
 
 This file uses bed12 format to show the bed file for each pre-collapsed read.
 
-  prefix_trans_report.txt
+prefix_trans_report.txt
 
 This file contains collapsing information for each transcript.
 Format as follows:
@@ -117,7 +117,7 @@ Format as follows:
   transcript_id   num_clusters    high_coverage   low_coverage    high_quality_percent    low_quality_percent     start_wobble_list       end_wobble_list
   G1.1    1       99.83   99.83   95.43   95.43   0       0
 
-  prefix_varcov.txt
+prefix_varcov.txt
 
 This file contains the coverage information for each variant detected.
 Format as follows:
@@ -125,7 +125,7 @@ Format as follows:
   positions       overlap_clusters
   1_117276,1_117295       15_25_c205247/3/1197,1_14_c115955/1/1379,1_14_c126599/1/1419,1_14_c16580/3/1270,1_14_c80976/2/2080
 
-  prefix_variants.txt
+prefix_variants.txt
 
 This file contains the variants called.
 Format as follows:
