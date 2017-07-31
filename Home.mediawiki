@@ -26,5 +26,5 @@ optional arguments:
 
 Default command would look like this:
 
-python Tama_collapse.py -s sam -f fasta -p prefix -x capped
+python Tama_collapse.py -s mapped_reads.sam -f genome.fa -p prefix -x capped
 
