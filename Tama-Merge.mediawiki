@@ -23,7 +23,7 @@ Detailed explanation of arguments:
 
 The filelist file contains the name of the files you want to merge as well as some additional information. The format for the file should be like this (tab separated):
 
-  file_name    cap_flag    merge_priority(start,jucntions,end)    source_name
+  file_name    cap_flag    merge_priority(start,junctions,end)    source_name
   annotation_capped.bed        capped  1,1,1   cap_lib
   annotation_nocap.bed        no_cap  2,1,1   nocap_lib
 
