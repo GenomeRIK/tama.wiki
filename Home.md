@@ -13,3 +13,11 @@ See here for links to manuals for specific tools:
 [Tama Collapse](https://github.com/GenomeRIK/tama/wiki/Tama-Collapse)
 
 [Tama Merge](https://github.com/GenomeRIK/tama/wiki/Tama-Merge)
+
+**Introduction**
+
+TAMA is a bioinformatics package intended to be used for constructing transcriptome/genome annotations. TAMA is ideal for working with Iso-Seq (long read RNA sequencing) data. However, due to its modular nature, it can be used for other data types as well. 
+
+The core philosophy behind TAMA is to provide a modular set of tools with full algorithm transparency. This is intended to make the package extremely flexible with respect to analysis goals and to give users more control over how the data is processed. 
+
+   
