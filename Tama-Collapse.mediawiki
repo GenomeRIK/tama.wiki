@@ -3,7 +3,7 @@
 '''Tama Collapse:'''
 
 
-usage: Tama_collapse.py [-h] [-s S] [-f F] [-p P] [-x X] [-e E] [-c C] [-i I] [-a A] [-m M] [-z Z]
+usage: tama_collapse.py [-h] [-s S] [-f F] [-p P] [-x X] [-e E] [-c C] [-i I] [-a A] [-m M] [-z Z]
 
 
 This script collapses mapped transcript models
@@ -24,7 +24,7 @@ arguments:
 
 Default command would look like this:
 
-python Tama_collapse.py -s mapped_reads.sam -f genome.fa -p prefix -x capped
+python tama_collapse.py -s mapped_reads.sam -f genome.fa -p prefix -x capped
 
 
 '''Detail explanation of optional arguments:'''
