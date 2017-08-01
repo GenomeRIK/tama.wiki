@@ -1,1 +1,20 @@
-adcad
+
+
+usage: Tacos_annomerge8.py [-h] [-f F] [-p P] [-e E] [-a A] [-j J] [-z Z]
+
+This script collapses mapped transcript models
+
+optional arguments:
+  -h, --help  show this help message and exit
+  -f F        File list
+  -p P        Output prefix
+  -e E        Collapse exon ends flag: common_ends or longest_ends
+  -a A        5 prime threshold
+  -j J        Exon ends threshold/ pslice junction threshold
+  -z Z        3 prime threshold
+
+
+  prefix.bed
+  prefix_gene_report.txt
+  prefix_merge.txt
+  prefix_trans_report.txt
