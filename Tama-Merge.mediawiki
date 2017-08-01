@@ -1,6 +1,6 @@
 '''TAMA Merge'''
 
-usage: Tacos_annomerge8.py [-h] [-f F] [-p P] [-e E] [-a A] [-j J] [-z Z]
+usage: tama_merge.py [-h] [-f F] [-p P] [-e E] [-a A] [-j J] [-z Z]
 
 This script merges transcriptomes.
 
@@ -15,7 +15,7 @@ optional arguments:
 
 Default command would look like this: 
 
-python Tama_merge.py  -f filelist.txt -p merged_annos 
+python tama_merge.py  -f filelist.txt -p merged_annos 
 
 Detailed explanation of arguments:
 
