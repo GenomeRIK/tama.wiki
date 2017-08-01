@@ -1,18 +1,58 @@
-
+TAMA Merge
 
 usage: Tacos_annomerge8.py [-h] [-f F] [-p P] [-e E] [-a A] [-j J] [-z Z]
 
-This script collapses mapped transcript models
+This script merges transcriptomes.
 
 optional arguments:
   -h, --help  show this help message and exit
   -f F        File list
   -p P        Output prefix
-  -e E        Collapse exon ends flag: common_ends or longest_ends
-  -a A        5 prime threshold
-  -j J        Exon ends threshold/ pslice junction threshold
-  -z Z        3 prime threshold
+  -e E        Collapse exon ends flag: common_ends or longest_ends (Default is common_ends)
+  -a A        5 prime threshold (Default is 10)
+  -j J        Exon ends threshold/ pslice junction threshold (Default is 10)
+  -z Z        3 prime threshold (Default is 10)
 
+Default command would look like this: 
+
+python Tama_merge.py  -f filelist.txt -p merged_annos 
+
+Detailed explanation of arguments:
+
+-f filelist.txt
+
+The filelist file contains the name of the files you want to merge as well as some additional information. The format for the file should be like this (tab separated):
+
+  file_name    cap_flag    merge_priority(start,jucntions,end)    source_name
+  annotation_capped.bed        capped  1,1,1   cap_lib
+  annotation_nocap.bed        no_cap  2,1,1   nocap_lib
+
+"cap_flag" can be one of two options "capped" or "no_cap". This represents whether the transcriptome start sites should be trusted or if transcripts should be merged into longer matching transcripts.
+
+"merge_priority" designates the rank of the information from each source with respect to start site, splice junctions, and end sites. "1" is the highest rank. So in the example above the "capped" transcriptome will have a start site priority over the "no_cap" transcriptome. 
+
+"source_name" is used for the source information files to show where each prediction comes from.  
+
+
+-p P        Output prefix
+
+The output prefix is the prefix that will be sued to name the output files. 
+
+-e E        Collapse exon ends flag: common_ends or longest_ends
+
+The collapse exon ends flag is used to determine whether an exon end feature should be chosen based on how common it is (common_ends) or if it makes the longest exon (longest_ends). Default is common_ends. 
+
+-a A        5 prime threshold
+
+The 5 prime threshold is the amount of tolerance at the 5' end of the transcript for grouping reads to be collapsed. 
+
+-j J        Exon ends threshold/ pslice junction threshold
+
+The Exon/Splice junction threshold is the amount of tolerance for the splice junctions of the transcript for grouping reads to be collapsed. 
+
+-z Z        3 prime threshold
+
+The 3 prime threshold is the amount of tolerance for the 3' end of the transcript for grouping reads to be collapsed. 
 
   prefix.bed
   prefix_gene_report.txt
