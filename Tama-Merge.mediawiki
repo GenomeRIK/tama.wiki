@@ -1,4 +1,4 @@
-TAMA Merge
+'''TAMA Merge'''
 
 usage: Tacos_annomerge8.py [-h] [-f F] [-p P] [-e E] [-a A] [-j J] [-z Z]
 
@@ -19,7 +19,7 @@ python Tama_merge.py  -f filelist.txt -p merged_annos
 
 Detailed explanation of arguments:
 
--f filelist.txt
+'''-f filelist.txt'''
 
 The filelist file contains the name of the files you want to merge as well as some additional information. The format for the file should be like this (tab separated):
 
@@ -34,27 +34,27 @@ The filelist file contains the name of the files you want to merge as well as so
 "source_name" is used for the source information files to show where each prediction comes from.  
 
 
--p P        Output prefix
+'''-p P        Output prefix'''
 
 The output prefix is the prefix that will be sued to name the output files. 
 
--e E        Collapse exon ends flag: common_ends or longest_ends
+'''-e E        Collapse exon ends flag: common_ends or longest_ends'''
 
 The collapse exon ends flag is used to determine whether an exon end feature should be chosen based on how common it is (common_ends) or if it makes the longest exon (longest_ends). Default is common_ends. 
 
--a A        5 prime threshold
+'''-a A        5 prime threshold'''
 
 The 5 prime threshold is the amount of tolerance at the 5' end of the transcript for grouping reads to be collapsed. 
 
--m M        Exon ends threshold/ pslice junction threshold
+'''-m M        Exon ends threshold/ pslice junction threshold'''
 
 The Exon/Splice junction threshold is the amount of tolerance for the splice junctions of the transcript for grouping reads to be collapsed. 
 
--z Z        3 prime threshold
+'''-z Z        3 prime threshold'''
 
 The 3 prime threshold is the amount of tolerance for the 3' end of the transcript for grouping reads to be collapsed. 
 
-Outputs: 
+'''Outputs: '''
 
   prefix.bed
   prefix_gene_report.txt
@@ -63,11 +63,11 @@ Outputs:
 
 Detailed explanation:
 
-prefix.bed
+'''prefix.bed'''
 
 This is the main merged annotation file. 
 
-prefix_gene_report.txt
+'''prefix_gene_report.txt'''
 
 This contains a report of the genes from the merged file. 
 The format is as follows:
@@ -75,11 +75,11 @@ The format is as follows:
   G1      2       2       tissue1,tissue2        1       225     3214
 
 
-prefix_merge.txt
+'''prefix_merge.txt'''
 
 This contains a bed12 format file which shows the coordinates of each input transcript matched to the merged transcript ID.
 
-prefix_trans_report.txt
+'''prefix_trans_report.txt'''
 
 This contains the source information for each merged transcript. 
 The format is as follows:
