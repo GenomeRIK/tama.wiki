@@ -10,7 +10,7 @@ optional arguments:
   -p P        Output prefix
   -e E        Collapse exon ends flag: common_ends or longest_ends (Default is common_ends)
   -a A        5 prime threshold (Default is 10)
-  -j J        Exon ends threshold/ pslice junction threshold (Default is 10)
+  -j J        Exon ends threshold/ splice junction threshold (Default is 10)
   -z Z        3 prime threshold (Default is 10)
 
 Default command would look like this: 
