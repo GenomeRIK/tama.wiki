@@ -20,4 +20,14 @@ TAMA is a bioinformatics package intended to be used for constructing transcript
 
 The core philosophy behind TAMA is to provide a modular set of tools with full algorithm transparency. This is intended to make the package extremely flexible with respect to analysis goals and to give users more control over how the data is processed. 
 
+**Iso-Seq Processing**
+
+Processing Iso-Seq data is comprised of three main steps. 
+
+1. Error correction
+2. Mapping
+3. Removing redundancy
+
+
+
    
