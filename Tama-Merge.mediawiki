@@ -10,7 +10,7 @@ optional arguments:
   -p P        Output prefix
   -e E        Collapse exon ends flag: common_ends or longest_ends (Default is common_ends)
   -a A        5 prime threshold (Default is 10)
-  -j J        Exon ends threshold/ splice junction threshold (Default is 10)
+  -m M        Exon ends threshold/ splice junction threshold (Default is 10)
   -z Z        3 prime threshold (Default is 10)
 
 Default command would look like this: 
@@ -46,7 +46,7 @@ The collapse exon ends flag is used to determine whether an exon end feature sho
 
 The 5 prime threshold is the amount of tolerance at the 5' end of the transcript for grouping reads to be collapsed. 
 
--j J        Exon ends threshold/ pslice junction threshold
+-m M        Exon ends threshold/ pslice junction threshold
 
 The Exon/Splice junction threshold is the amount of tolerance for the splice junctions of the transcript for grouping reads to be collapsed. 
 
@@ -54,7 +54,36 @@ The Exon/Splice junction threshold is the amount of tolerance for the splice jun
 
 The 3 prime threshold is the amount of tolerance for the 3' end of the transcript for grouping reads to be collapsed. 
 
+Outputs: 
+
   prefix.bed
   prefix_gene_report.txt
   prefix_merge.txt
   prefix_trans_report.txt
+
+Detailed explanation:
+
+prefix.bed
+
+This is the main merged annotation file. 
+
+prefix_gene_report.txt
+
+This contains a report of the genes from the merged file. 
+The format is as follows:
+  gene_id num_clusters    num_final_trans sources chrom   start   end
+  G1      2       2       tissue1,tissue2        1       225     3214
+
+
+prefix_merge.txt
+
+This contains a bed12 format file which shows the coordinates of each input transcript matched to the merged transcript ID.
+
+prefix_trans_report.txt
+
+This contains the source information for each merged transcript. 
+The format is as follows:
+
+  transcript_id   num_clusters    sources start_wobble_list       end_wobble_list exon_start_support      exon_end_support
+  G2.1    1       newnormbrain    0       0       newnormbrain_G2.1       newnormbrain_G2.1
+
