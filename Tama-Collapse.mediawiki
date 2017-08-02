@@ -1,7 +1,6 @@
+'''Tama Collapse'''
 
-
-'''Tama Collapse:'''
-
+TAMA Collapse is a tool that allows you to collapse redundant transcript models in your Iso-Seq data. 
 
 usage: tama_collapse.py [-h] [-s S] [-f F] [-p P] [-x X] [-e E] [-c C] [-i I] [-a A] [-m M] [-z Z]
 
