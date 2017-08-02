@@ -88,10 +88,12 @@ TAMA Collapse also provides the following information:
 4. Strand ambiguity
 
 You can find out more about using TAMA Collapse here:
-
 [TAMA Collapse](https://github.com/GenomeRIK/tama/wiki/Tama-Collapse)
 
 **6. Merge**
 
-Merging 
+Merging is the process of combining multiple transcriptomes. For instance, if you have Iso-Seq data for different tissue types you might want to process them separately and then combine them at the end to use as a transcriptome for downastream analysis. However, the act of merging transcriptomes is non-trivial with respect to choosing what criteria to use to merge transcript models. You probably would also like to keep a record of which models from your merged transcriptome came from which source. TAMA Merge was developed to deal with this. 
+
+You can find more information here:
+[TAMA Merge](https://github.com/GenomeRIK/tama/wiki/Tama-Merge) 
 
