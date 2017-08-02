@@ -37,6 +37,8 @@ These goals are achieved through the various steps of Iso-Seq processing:
 5. Collapse
 6. Merge
 
+![Iso-Seq Pipeline](https://github.com/GenomeRIK/tama/blob/master/images/Pipeline2.png)
+
 Steps 1-3 must be performed using the Official Iso-Seq software:
 [Iso-Seq Tofu](https://github.com/PacificBiosciences/cDNA_primer)
 
