@@ -88,6 +88,7 @@ TAMA Collapse also provides the following information:
 4. Strand ambiguity
 
 You can find out more about using TAMA Collapse here:
+
 [TAMA Collapse](https://github.com/GenomeRIK/tama/wiki/Tama-Collapse)
 
 **6. Merge**
