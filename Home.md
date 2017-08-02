@@ -74,14 +74,14 @@ More information can be found here:
 
 This step can take inputs from either the Classify step or the ICE step. GMAP just maps the transcript seuqences onto a genome assembly. You can also use any other mapper/aligner that can deal with long read splice aware mapping. 
 
-**5. Collapse**
+**5. TAMA Collapse**
 
 This step takes a bam/sam file from the transcript mapping and collapses redundant transcripts based on genomic location. The official Iso-Seq pipeline contains a script for this which can be found here:
 [Iso-Seq Collapse](https://github.com/PacificBiosciences/cDNA_primer/wiki/tofu-Tutorial-(optional).-Removing-redundant-transcripts)
 
-However, it is important to note that under its current implementation, it cannot handle Iso-Seq data from 5' cap selection libraries. 
+However, it is important to note that under its current implementation, it cannot handle Iso-Seq data from 5' cap selected libraries. 
 
-TAMA Collapse performs this step. It can handle all Iso-Seq libraries and gives the user much greater amount of control over how the collapsing is done. 
+TAMA Collapse performs this step. It can handle all Iso-Seq libraries and gives the user much more control over how the collapsing is done. 
 TAMA Collapse also provides the following information:
 1. Source information for each predicted feature
 2. Variation calling
@@ -91,7 +91,7 @@ TAMA Collapse also provides the following information:
 You can find out more about using TAMA Collapse here:
 [TAMA Collapse](https://github.com/GenomeRIK/tama/wiki/Tama-Collapse)
 
-**6. Merge**
+**6. TAMA Merge**
 
 Merging is the process of combining multiple transcriptomes. For instance, if you have Iso-Seq data for different tissue types you might want to process them separately and then combine them at the end to use as a transcriptome for downastream analysis. However, the act of merging transcriptomes is non-trivial with respect to choosing what criteria to use to merge transcript models. You probably would also like to keep a record of which models from your merged transcriptome came from which source. TAMA Merge was developed to deal with this. 
 
