@@ -71,9 +71,26 @@ More information can be found here:
 
 **4. GMAP**
 
-This step 
+This step can take inputs from either the Classify step or the ICE step. GMAP just maps the transcript seuqences onto a genome assembly. You can also use any other mapper/aligner that can deal with long read splice aware mapping. 
 
 **5. Collapse**
+
+This step takes a bam/sam file from the transcript mapping and collapses redundant transcripts based on genomic location. The official Iso-Seq pipeline contains a script for this which can be found here:
+[Iso-Seq Collapse](https://github.com/PacificBiosciences/cDNA_primer/wiki/tofu-Tutorial-(optional).-Removing-redundant-transcripts)
+
+However, it is important to note that under its current implementation, it cannot handle Iso-Seq data from 5' cap selection libraries. 
+
+TAMA Collapse performs this step. It can handle all Iso-Seq libraries and gives the user much greater amount of control over how the collapsing is done. 
+TAMA Collapse also provides the following information:
+1. Source information for each predicted feature
+2. Variation calling
+3. Genomic poly-A detection
+4. Strand ambiguity
+
+You can find out more about using TAMA Collapse here:
+[TAMA Collapse](https://github.com/GenomeRIK/tama/wiki/Tama-Collapse)
+
 **6. Merge**
 
+Merging 
 
