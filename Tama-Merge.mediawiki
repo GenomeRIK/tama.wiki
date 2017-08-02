@@ -1,5 +1,7 @@
 '''TAMA Merge'''
 
+TAMA Merge is a tool that allows you to merge multiple transcriptomes while maintaining source information.
+
 usage: tama_merge.py [-h] [-f F] [-p P] [-e E] [-a A] [-j J] [-z Z]
 
 This script merges transcriptomes.
