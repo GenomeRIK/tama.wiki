@@ -51,20 +51,29 @@ You can see a visual representation of the pipeline below:
 
 **Detailed explanations of Iso-Seq pipeline:**
 
-1. Primary error correction, aka Circular Consensus Sequence (CCS) calling
+**1. Primary error correction, aka Circular Consensus Sequence (CCS) calling**
 
 This is the very first step in processing raw Iso-Seq data. Currently, there are no alternative software for performing this step. You must use the official Iso-Seq software. In this step, a "multiple" sequence alignment is performed on each read so that the subreads can be used to do error correction. The resulting file is in fasta format and contains the error corrected single read termed Read of Insert (ROI). 
 More information can be found here: 
 [Iso-Seq Primary Error Correction](https://github.com/PacificBiosciences/cDNA_primer/wiki/Understanding-PacBio-transcriptome-data)
 
-2. Classify
+**2. Classify**
 
-This step uses the fasta file from the first step to do several things: remove adapters, remove poly-A tails, and remove artificial concatemers. The end result is a fasta file with the transcript sequence represented from 5' to 3' with no adapters or poly-A tails. More information can be found here:
+This step uses the fasta file from the first step to do several things: remove adapters, remove poly-A tails, and remove artificial concatemers. The end result is a fasta file with the transcript sequence represented from 5' to 3' with no adapters or poly-A tails. It is important to note that this step requires the adapter sequences used during library preparation. In the SMRT Portal (GUI version) software you currently cannot choose the adapter sequences and the official adapater sequences are used by default. However, in the command line version (Tofu), you can supply your own fasta file with adapter sequences. Thus if you used different adapter sequences (i.e. 5' cap selection kits), you will need to run the command line version. 
+More information can be found here:
 [Iso-Seq Classify](https://github.com/PacificBiosciences/cDNA_primer/wiki/RS_IsoSeq-%28v2.3%29-Tutorial-%231.-Getting-full-length-reads) 
 
-3. Iterative Clustering for Error correction (ICE)
-4. GMAP
-5. Collapse
-6. Merge
+**3. Iterative Clustering for Error correction (ICE)**
+
+This step takes the output from step 2 and clusters the transcript sequences by similarity. It then makes a multiple alignment of each cluster and performs error correction using this alignment. This step is optional and if you are interested in allele specific expression/transcript phasing, you should not run this step as it can removed allele specific sequence variation.
+More information can be found here:
+ [Iso-Seq ICE](https://github.com/PacificBiosciences/cDNA_primer/wiki/RS_IsoSeq-%28v2.3%29-Tutorial-%232.-Isoform-level-clustering-%28ICE-and-Quiver%29)
+
+**4. GMAP**
+
+This step 
+
+**5. Collapse**
+**6. Merge**
 
 
