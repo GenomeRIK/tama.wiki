@@ -4,6 +4,9 @@ TAMA Collapse is a tool that allows you to collapse redundant transcript models 
 
 '''Detailed explanation of TAMA Collapse:'''
 
+After you map your Iso-Seq data onto a genome assembly you will notice that within some gene models there are multiple transcripts which appear to be very similar. Collapsing is the process of figuring out which transcripts are similar enough to be collapsed into a single transcript model. While this may sound trivial, it is actually a complex problem. For example, let's take a look at the Iso-Seq Tofu algorithm for collapsing. While not specifically termed on the Tofu site there are 2 modes of collapsing allowed for Tofu Collapse which I have named "Transcription Start Site Collapse" (TSSC) and "Exon Cascade Collapse" (ECC).
+
+TSSC will collapse all transcripts with matching 3' end, matching spice junctions, and matching number of exons. The 5' end  (or transcription start site) can differ. ECC will collapse all transcripts with matching 3' end and matching splice junctions. However, the transcripts to be collapsed do not need to have the same number of exons. See below for a diagram of this behaviour:    
 
 [[https://github.com/GenomeRIK/tama/blob/master/images/Collapse1.png]]
 
