@@ -2,6 +2,22 @@
 
 TAMA Merge is a tool that allows you to merge multiple transcriptomes while maintaining source information.
 
+'''Detailed explanation of TAMA Merge:'''
+
+Are you interested in:
+1. Combining your Iso-Seq data from different tissue types/library preps into a single transcriptome.
+2. Comparing your Iso-Seq data to the reference annotation (or short read RNAseq annotation). 
+3. Combining your Iso-Seq data with a short read RNAseq annotation and with the reference annotation.
+4. Doing any of the above while still maintaining source information.
+5. Doing any of the above with the power to define merging parameters.
+
+If so, TAMA Merge is probably what you are looking for. 
+
+TAMA Merge takes as input multiple transcriptomes in bed12 format. It then compares the transcript models from each transcriptome and merges models based on the similarity of features (transcription start/end sites and exon start/end sites). The ouput is a merged transcriptome in bed12 format along with other files containing source information. 
+
+
+'''Manual'''
+
 usage: tama_merge.py [-h] [-f F] [-p P] [-e E] [-a A] [-j J] [-z Z]
 
 This script merges transcriptomes.
