@@ -22,12 +22,27 @@ The core philosophy behind TAMA is to provide a modular set of tools with full a
 
 **Iso-Seq Processing**
 
-Processing Iso-Seq data is comprised of three main steps. 
+Processing Iso-Seq data is comprised of three main goals: 
 
 1. Error correction
 2. Mapping
 3. Removing redundancy
 
+These goals are achieved through the various steps of Iso-Seq processing:
+
+1. Primary error correction, aka Circular Consensus Sequence (CCS) calling
+2. Classify
+3. Iterative Clustering for Error correction (ICE)
+4. GMAP
+5. Collapse
+6. Merge
+
+Steps 1-3 must be performed using the Official Iso-Seq software:
+[Iso-Seq Tofu](https://github.com/PacificBiosciences/cDNA_primer)
+
+Step 4 is a mapper that is included in the official Iso-Seq package but can be installed separately directly from the developer. 
+
+Step 5 and 6 is where TAMA jumps in. 
 
 ![Iso-Seq Pipeline](https://github.com/GenomeRIK/tama/blob/master/images/Pipeline1.png)
    
