@@ -29,5 +29,5 @@ Processing Iso-Seq data is comprised of three main steps.
 3. Removing redundancy
 
 
-
+![Iso-Seq Pipeline](https://github.com/GenomeRIK/tama/blob/master/images/Pipeline1.png)
    
