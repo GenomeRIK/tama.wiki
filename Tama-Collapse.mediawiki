@@ -10,7 +10,9 @@ TSSC will collapse all transcripts with matching 3' end, matching spice junction
 
 [[https://github.com/GenomeRIK/tama/blob/master/images/Collapse1.png]]
 
-
+You might be wondering why the 5' end is allowed to differ in both modes. This was done because the official Iso-Seq library preparation protocol does not include a 5' cap selection step. This means that transcripts that have been degreaded from the 5' end are sequenced as well. Thus with the standard protocol it is impossible to distinguish transcripts based on their 5' end alone. 
+A more detailed explanation of this can be found in this paper:
+[https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-017-3691-9]
 
 '''Manual '''
 
