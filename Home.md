@@ -42,7 +42,29 @@ Steps 1-3 must be performed using the Official Iso-Seq software:
 
 Step 4 is a mapper that is included in the official Iso-Seq package but can be installed separately directly from the developer. 
 
-Step 5 and 6 is where TAMA jumps in. 
+Step 5 and 6 is where TAMA jumps in.
+
+You can see a visual representation of the pipeline below: 
 
 ![Iso-Seq Pipeline](https://github.com/GenomeRIK/tama/blob/master/images/Pipeline1.png)
    
+
+**Detailed explanations of Iso-Seq pipeline:**
+
+1. Primary error correction, aka Circular Consensus Sequence (CCS) calling
+
+This is the very first step in processing raw Iso-Seq data. Currently, there are no alternative software for performing this step. You must use the official Iso-Seq software. In this step, a "multiple" sequence alignment is performed on each read so that the subreads can be used to do error correction. The resulting file is in fasta format and contains the error corrected single read termed Read of Insert (ROI). 
+More information can be found here: 
+[Iso-Seq Primary Error Correction](https://github.com/PacificBiosciences/cDNA_primer/wiki/Understanding-PacBio-transcriptome-data)
+
+2. Classify
+
+This step uses the fasta file from the first step to do several things: remove adapters, remove poly-A tails, and remove artificial concatemers. The end result is a fasta file with the transcript sequence represented from 5' to 3' with no adapters or poly-A tails. More information can be found here:
+[Iso-Seq Classify](https://github.com/PacificBiosciences/cDNA_primer/wiki/RS_IsoSeq-%28v2.3%29-Tutorial-%231.-Getting-full-length-reads) 
+
+3. Iterative Clustering for Error correction (ICE)
+4. GMAP
+5. Collapse
+6. Merge
+
+
