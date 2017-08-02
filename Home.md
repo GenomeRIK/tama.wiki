@@ -45,9 +45,8 @@ Step 4 is a mapper that is included in the official Iso-Seq package but can be i
 Step 5 and 6 is where TAMA jumps in.
 
 You can see a visual representation of the pipeline below: 
+![https://github.com/GenomeRIK/tama/blob/master/images/Pipeline2.png](Iso-Seq Pipeline)
 
-![Iso-Seq Pipeline](https://github.com/GenomeRIK/tama/blob/master/images/Pipeline1.png)
-   
 
 **Detailed explanations of Iso-Seq pipeline:**
 
