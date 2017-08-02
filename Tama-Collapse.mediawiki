@@ -2,6 +2,9 @@
 
 TAMA Collapse is a tool that allows you to collapse redundant transcript models in your Iso-Seq data. 
 
+[[https://github.com/GenomeRIK/tama/blob/master/images/Collapse1.png]]
+
+
 usage: tama_collapse.py [-h] [-s S] [-f F] [-p P] [-x X] [-e E] [-c C] [-i I] [-a A] [-m M] [-z Z]
 
 
