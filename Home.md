@@ -73,7 +73,7 @@ More information can be found here:
 
 **4. GMAP**
 
-This step can take inputs from either the Classify step or the ICE step. GMAP just maps the transcript seuqences onto a genome assembly. You can also use any other mapper/aligner that can deal with long read splice aware mapping. 
+This step can take inputs from either the Classify step or the ICE step. GMAP just maps the transcript sequences onto a genome assembly. You can also use any other mapper/aligner that can deal with long read splice aware mapping. 
 
 **5. TAMA Collapse**
 
