@@ -64,6 +64,9 @@ Default command would look like this:
 
 python tama_collapse.py -s mapped_reads.sam -f genome.fa -p prefix -x capped
 
+Note: 
+The SAM file should be sorted and should not be compressed into BAM.
+The fasta file input should be for the genome assembly that was used to create the SAM file.
 
 '''Detail explanation of optional arguments:'''
 
