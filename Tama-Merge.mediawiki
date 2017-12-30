@@ -46,7 +46,7 @@ The filelist file contains the name of the files you want to merge as well as so
   annotation_capped.bed        capped  1,1,1   cap_lib
   annotation_nocap.bed        no_cap  2,1,1   nocap_lib
 
-"cap_flag" can be one of two options "capped" or "no_cap". This represents whether the transcriptome start sites should be trusted or if transcripts should be merged into longer matching transcripts.
+"cap_flag" can be one of two options "capped" or "no_cap". This represents whether the transcriptome start sites should be trusted or if transcripts should be merged into longer matching transcripts. If "no_cap" is selected for a dataset, the start priority will be placed at last regardless of what is set in the filelist file. 
 
 "merge_priority" designates the rank of the information from each source with respect to start site, splice junctions, and end sites. "1" is the highest rank. So in the example above the "capped" transcriptome will have a start site priority over the "no_cap" transcriptome. 
 
