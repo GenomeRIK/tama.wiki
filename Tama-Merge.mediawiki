@@ -31,6 +31,8 @@ optional arguments:
   -a A        5 prime threshold (Default is 10)
   -m M        Exon ends threshold/ splice junction threshold (Default is 10)
   -z Z        3 prime threshold (Default is 10)
+  -d D        Flag for merging duplicate transcript groups (default is no
+              merge and quit when duplicates are found)
 
 Default command would look like this: 
 
@@ -73,6 +75,10 @@ The Exon/Splice junction threshold is the amount of tolerance for the splice jun
 
 The 3 prime threshold is the amount of tolerance for the 3' end of the transcript for grouping reads to be collapsed. 
 
+'''-d D        Flag for merging duplicate transcript groups '''
+
+Either no_merge (default) or merge_dup. This gives you the choice to merge duplicate groups where different transcripts in different groups happen to collapse to the same model. If no_merge is used and there is a duplicate, the program will exit early and not complete the run. You can also adjust the thresholds (increase allowances) to avoid duplicates.
+
 '''Outputs: '''
 
   prefix.bed
@@ -105,4 +111,3 @@ The format is as follows:
 
   transcript_id   num_clusters    sources start_wobble_list       end_wobble_list exon_start_support      exon_end_support
   G2.1    1       newnormbrain    0       0       newnormbrain_G2.1       newnormbrain_G2.1
-
