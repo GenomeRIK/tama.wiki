@@ -186,7 +186,7 @@ start_wobble_list - Range of exon starts from reads supporting this exon start.
 end_wobble_list - Range of exon ends from reads supporting this exon end.
 
 collapse_sj_start_err - Splice junction priority for exon starts for highest priority support.
- 
+
 collapse_sj_end_err - Splice junction priority for exon ends for highest priority support.
 
 collapse_error_nuc - Mapping mismatches occurring within threshold of splice junctions. The format for this line is as follows:
