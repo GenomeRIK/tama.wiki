@@ -60,7 +60,7 @@ arguments:
   -z Z        3 prime threshold (default 10)
   -d D        Flag for merging duplicate transcript groups (default no_merge quits when duplicates are found, merge_dup will merge duplicates)
   -sj SJ      Use error threshold to prioritize the use of splice junction information from collapsing transcripts(default no_priority, activate with sj_priority)
-  -sjt SJT    Threshold for detecting errors near splice junctions
+  -sjt SJT    Threshold for detecting errors near splice junctions (default is 10bp)
 
 Default command would look like this:
 
