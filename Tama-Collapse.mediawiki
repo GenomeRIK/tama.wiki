@@ -195,14 +195,16 @@ Splice junctions are delimited by ";".
 
 Upstream and downstream of splice junction is delimited by ">".
 
-Different mismatches from different reads for a give splice junction side are delimited with "-".
+Different mismatches from different reads for a given splice junction side are delimited with "-".
 
 Mismatch types from the SAM CIGAR string are delimited by "_".
 
 Single nucleotide mismatch (not indel) will display the position in relation to the splice junction and the read base and the genome base as such:
 
 position.read base.genome base
+
 Example:
+
 6.T.A
 
 
