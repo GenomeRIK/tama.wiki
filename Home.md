@@ -37,7 +37,7 @@ These goals are achieved through the various steps of Iso-Seq processing:
 5. Collapse
 6. Merge
 
-
+You can see a visual representation of the pipeline below: 
 ![Iso-Seq Pipeline](https://github.com/GenomeRIK/tama/blob/master/images/Pipeline2.png)
 
 Steps 1-3 must be performed using the Official Iso-Seq software:
@@ -47,8 +47,7 @@ Step 4 is a mapper that is included in the official Iso-Seq package but can be i
 
 Step 5 and 6 is where TAMA jumps in.
 
-You can see a visual representation of the pipeline below: 
-![https://github.com/GenomeRIK/tama/blob/master/images/Pipeline2.png](Iso-Seq Pipeline)
+
 
 
 **Detailed explanations of Iso-Seq pipeline:**
@@ -98,4 +97,3 @@ Merging is the process of combining multiple transcriptomes. For instance, if yo
 
 You can find more information here:
 [TAMA Merge](https://github.com/GenomeRIK/tama/wiki/Tama-Merge) 
-
