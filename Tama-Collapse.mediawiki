@@ -103,6 +103,22 @@ The Exon/Splice junction threshold is the amount of tolerance for the splice jun
 
 The 3 prime threshold is the amount of tolerance for the 3' end of the transcript for grouping reads to be collapsed.
 
+'''-d D        Flag for merging duplicate transcript groups (default no_merge quits when duplicates are found, merge_dup will merge duplicates)'''
+
+When collapsing transcripts, there can be events where different groups of transcript collapse into the same model. I call these duplicate transcript groups. By default TAMA Collapse will not merge these groups during collapsing and will exit the run prematurely with an error output. If you wish to merge these groups, use the merge_dup flag.  
+
+'''-sj SJ      Use error threshold to prioritize the use of splice junction information from collapsing transcripts(default no_priority, activate with sj_priority)'''
+
+I call this option splice junction priority. Basically if you turn this on, TAMA Collapse will search for mismatches in the regions on each side of each splice junction. The length of the regions are defined by the SJT flag. TAMA Collapse will then rank the splice junction evidence from each transcript/read as either 0, 1, 2, or 3 with 0 being highest priroity. These rankings are defined as follows:
+0 - No mismatches on either side of the splice junction
+1 - One mismatch on the other side of the splice junction (if we are determining the priority of an exon start, a priority of 1 would mean there is a mismatch in the sequence within the region of the previous exon's end).
+2 - One mismatch on the same side of the splice junction (if we are determining the priority of an exon start, a priority of 2 would mean there is a mismatch in the sequence within the region of this exon start).
+3 - There are mismatches on both sides of the splice junction 
+TAMA Collapse will use these rankings to decide which splice junction (exon start and exon end) to use for the final model. 
+
+'''-sjt SJT    Threshold for detecting errors near splice junctions (default is 10bp)'''
+
+This is the length threshold for the regions to observe for splice junction priority. The default is 10bp which means TAMA collapse will look at the 10bp region upstream and downstream of the splice junction.
 
 '''Outputs:'''
 
