@@ -118,6 +118,7 @@ I call this option splice junction priority. Basically if you turn this on, TAMA
 2 - One mismatch on the same side of the splice junction (if we are determining the priority of an exon start, a priority of 2 would mean there is a mismatch in the sequence within the region of this exon start).
 
 3 - There are mismatches on both sides of the splice junction 
+
 TAMA Collapse will use these rankings to decide which splice junction (exon start and exon end) to use for the final model. 
 
 '''-sjt SJT    Threshold for detecting errors near splice junctions (default is 10bp)'''
