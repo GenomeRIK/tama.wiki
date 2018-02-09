@@ -38,6 +38,7 @@ These goals are achieved through the various steps of Iso-Seq processing:
 6. Merge
 
 You can see a visual representation of the pipeline below: 
+
 ![Iso-Seq Pipeline](https://github.com/GenomeRIK/tama/blob/master/images/Pipeline2.png)
 
 Steps 1-3 must be performed using the Official Iso-Seq software:
