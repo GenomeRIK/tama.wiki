@@ -104,7 +104,10 @@ The format is as follows:
 
 '''prefix_merge.txt'''
 
-This contains a bed12 format file which shows the coordinates of each input transcript matched to the merged transcript ID.
+This contains a bed12 format file which shows the coordinates of each input transcript matched to the merged transcript ID. I used the "txt" extension even though it is a bed file just to avoid confusion with the main bed file. You can use this file to map the final merged transcript models to their pre-merged supporting transcripts. 
+
+  1       219     3261    G1.2;spleen_G1.1        40      +       219     3261    255,0,0 5       98,93,181,107,714       0,1457,1757,2132,2328
+
 
 '''prefix_trans_report.txt'''
 
