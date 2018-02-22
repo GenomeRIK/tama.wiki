@@ -96,7 +96,7 @@ This is the main merged annotation file.
 
 '''prefix_gene_report.txt'''
 
-This contains a report of the genes from the merged file. 
+This contains a report of the genes from the merged file. "num_clusters" refers to the number of source transcripts that were used to make this gene model. "num_final_trans" refers to the number of transcripts in the final gene model.
 The format is as follows:
   gene_id num_clusters    num_final_trans sources chrom   start   end
   G1      2       2       tissue1,tissue2        1       225     3214
