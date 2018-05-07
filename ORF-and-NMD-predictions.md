@@ -61,7 +61,7 @@ blastp - output from Blastp in previous step
 
 outfile - name of output file from parsing
 
-5. Create new bed file with CDS regions
+**5. Create new bed file with CDS regions**
 
 Use tama_cds_regions_bed_add.py to create the annotation bed file with CDS regions added.
 
