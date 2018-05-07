@@ -16,6 +16,7 @@ This manual assumes that you have run TAMA Collapse or TAMA Merge and now have a
 Use Bedtools to convert your bed file into a fasta file.
 
 Example command:
+
 bedtools getfasta -name -split -s -fi ${fasta} -bed ${bed} -fo ${outfile} 
 
 fasta - this is the fasta file for the genome assembly
@@ -29,6 +30,7 @@ outfile - this is the name of the output fasta file
 Use tama_orf_seeker.py to get ORF amino acid sequences.
 
 Example command:
+
 python tama_orf_seeker.py  ${fasta} ${outfile}
 
 fasta - this is the fasta file for your transcript sequences that you produced in the previous step
@@ -40,6 +42,7 @@ outfile - the name of the output fasta file which contains the ORF amino acid se
 Use blastp and a local Uniref database to find protein hits.
 
 Example command:
+
 blastp -evalue 1e-10 -num_threads 16 -db ${uniref} -query ${orf}
 
 uniref - Uniref/Uniprot fasta file
@@ -51,6 +54,7 @@ orf - ORF fasta file from previous step
 Use tama_orf_blastp_parser.py to parse the results from Blastp.
 
 Example command:
+
 python tama_orf_blastp_parser.py ${blastp} ${outfile}
 
 blastp - output from Blastp in previous step
@@ -62,6 +66,7 @@ outfile - name of output file from parsing
 Use tama_cds_regions_bed_add.py to create the annotation bed file with CDS regions added.
 
 Example command:
+
 python tama_cds_regions_bed_add.py ${orf} ${bed} ${fasta} ${outfile}
 
 orf - The output file from the previous step
