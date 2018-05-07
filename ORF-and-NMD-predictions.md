@@ -19,7 +19,9 @@ Example command:
 bedtools getfasta -name -split -s -fi ${fasta} -bed ${bed} -fo ${outfile} 
 
 fasta - this is the fasta file for the genome assembly
+
 bed - this is the bed12 file for the annotation
+
 outfile - this is the name of the output fasta file
 
 **2. Getting open read frames (ORF) from the transcript sequences**
@@ -30,6 +32,7 @@ Example command:
 python tama_orf_seeker.py  ${fasta} ${outfile}
 
 fasta - this is the fasta file for your transcript sequences that you produced in the previous step
+
 outfile - the name of the output fasta file which contains the ORF amino acid sequences
 
 **3. Blasting the amino acid sequences against the Uniprot/Uniref protein database**
@@ -40,6 +43,7 @@ Example command:
 blastp -evalue 1e-10 -num_threads 16 -db ${uniref} -query ${orf}
 
 uniref - Uniref/Uniprot fasta file
+
 orf - ORF fasta file from previous step
 
 **4. Parsing the Blastp output file for top hits**
@@ -50,6 +54,22 @@ Example command:
 python tama_orf_blastp_parser.py ${blastp} ${outfile}
 
 blastp - output from Blastp in previous step
+
 outfile - name of output file from parsing
+
+5. Create new bed file with CDS regions
+
+Use tama_cds_regions_bed_add.py to create the annotation bed file with CDS regions added.
+
+Example command:
+python tama_cds_regions_bed_add.py ${orf} ${bed} ${fasta} ${outfile}
+
+orf - The output file from the previous step
+
+bed - The bed annotation file that you started with in this pipeline
+
+fasta - The transcript fasta file from the first step
+
+outfile - The output bed file with CDS regions
 
 
