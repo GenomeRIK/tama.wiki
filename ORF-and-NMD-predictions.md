@@ -37,5 +37,19 @@ outfile - the name of the output fasta file which contains the ORF amino acid se
 Use blastp and a local Uniref database to find protein hits.
 
 Example command:
-blastp -evalue 1e-10 -num_threads 16 -db uniprot_db.fa -query orf_pred_tama_merge.fa
+blastp -evalue 1e-10 -num_threads 16 -db ${uniref} -query ${orf}
+
+uniref - Uniref/Uniprot fasta file
+orf - ORF fasta file from previous step
+
+**4. Parsing the Blastp output file for top hits**
+
+Use tama_orf_blastp_parser.py to parse the results from Blastp.
+
+Example command:
+python tama_orf_blastp_parser.py ${blastp} ${outfile}
+
+blastp - output from Blastp in previous step
+outfile - name of output file from parsing
+
 
