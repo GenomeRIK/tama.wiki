@@ -21,6 +21,20 @@ fasta - this is the fasta file for the genome assembly
 bed - this is the bed12 file for the annotation
 outfile - this is the name of the output fasta file
 
+2. Getting open read frames (ORF) from the transcript sequences
 
+Use tama_orf_seeker.py to get ORF amino acid sequences.
 
+Example command:
+python tama_orf_seeker.py  ${fasta} ${outfile}
+
+fasta - this is the fasta file for your transcript sequences that you produced in the previous step
+outfile - the name of the output fasta file which contains the ORF amino acid sequences
+
+3. Blasting the amino acid sequences against the Uniprot/Uniref protein database
+
+Use blastp and a local Uniref database to find protein hits.
+
+Example command:
+blastp -evalue 1e-10 -num_threads 16 -db uniprot_db.fa -query orf_pred_tama_merge.fa
 
