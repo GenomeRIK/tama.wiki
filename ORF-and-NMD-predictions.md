@@ -3,14 +3,14 @@ This is the manual for running the ORF and NMD prediction pipelines.
 
 This manual assumes that you have run TAMA Collapse or TAMA Merge and now have a bed file in their respective formats.
 
-Other software and data required for this pipeline:
+**Other software and data required for this pipeline:**
 1. Bedtools
 2. Blastp
 3. Uniref database files
 
 
-Pipeline:
-1. Converting the bed files into fasta files
+**Pipeline:**
+**1. Converting the bed files into fasta files**
 
 Use Bedtools to convert your bed file into a fasta file.
 
@@ -21,7 +21,7 @@ fasta - this is the fasta file for the genome assembly
 bed - this is the bed12 file for the annotation
 outfile - this is the name of the output fasta file
 
-2. Getting open read frames (ORF) from the transcript sequences
+**2. Getting open read frames (ORF) from the transcript sequences**
 
 Use tama_orf_seeker.py to get ORF amino acid sequences.
 
@@ -31,7 +31,7 @@ python tama_orf_seeker.py  ${fasta} ${outfile}
 fasta - this is the fasta file for your transcript sequences that you produced in the previous step
 outfile - the name of the output fasta file which contains the ORF amino acid sequences
 
-3. Blasting the amino acid sequences against the Uniprot/Uniref protein database
+**3. Blasting the amino acid sequences against the Uniprot/Uniref protein database**
 
 Use blastp and a local Uniref database to find protein hits.
 
