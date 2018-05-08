@@ -32,7 +32,7 @@ Use tama_orf_seeker.py to get ORF amino acid sequences.
 
 Example command:
 
-_python tama_orf_seeker.py  ${fasta} ${outfile}_
+**_python tama_orf_seeker.py  ${fasta} ${outfile}_**
 
 fasta - this is the fasta file for your transcript sequences that you produced in the previous step
 
@@ -45,7 +45,7 @@ Use blastp and a local Uniref database to find protein hits.
 
 Example command:
 
-_blastp -evalue 1e-10 -num_threads 16 -db ${uniref} -query ${orf}_
+**_blastp -evalue 1e-10 -num_threads 16 -db ${uniref} -query ${orf}_**
 
 uniref - Uniref/Uniprot fasta file
 
@@ -58,7 +58,7 @@ Use tama_orf_blastp_parser.py to parse the results from Blastp.
 
 Example command:
 
-_python tama_orf_blastp_parser.py ${blastp} ${outfile}_
+**_python tama_orf_blastp_parser.py ${blastp} ${outfile}_**
 
 blastp - output from Blastp in previous step
 
@@ -71,7 +71,7 @@ Use tama_cds_regions_bed_add.py to create the annotation bed file with CDS regio
 
 Example command:
 
-_python tama_cds_regions_bed_add.py ${orf} ${bed} ${fasta} ${outfile}_
+**_python tama_cds_regions_bed_add.py ${orf} ${bed} ${fasta} ${outfile}_**
 
 orf - The output file from the previous step
 
