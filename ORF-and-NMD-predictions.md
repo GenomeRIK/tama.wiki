@@ -32,7 +32,7 @@ Use tama_orf_seeker.py to get ORF amino acid sequences.
 
 Example command:
 
-**_python tama_orf_seeker.py  ${fasta} ${outfile}_**
+**_python tama_orf_seeker.py  -f ${fasta} -o ${outfile}_**
 
 fasta - this is the fasta file for your transcript sequences that you produced in the previous step
 
@@ -60,7 +60,7 @@ Use tama_orf_blastp_parser.py to parse the results from Blastp.
 
 Example command:
 
-**_python tama_orf_blastp_parser.py ${blastp} ${outfile}_**
+**_python tama_orf_blastp_parser.py -b ${blastp} -o ${outfile}_**
 
 blastp - output from Blastp in previous step
 
@@ -73,7 +73,7 @@ Use tama_cds_regions_bed_add.py to create the annotation bed file with CDS regio
 
 Example command:
 
-**_python tama_cds_regions_bed_add.py ${orf} ${bed} ${fasta} ${outfile}_**
+**_python tama_cds_regions_bed_add.py -p ${orf} -a ${bed} -f ${fasta} -o ${outfile}_**
 
 orf - The output file from the previous step
 
