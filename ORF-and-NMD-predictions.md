@@ -9,7 +9,7 @@ This manual assumes that you have run TAMA Collapse or TAMA Merge and now have a
 3. Uniref database files
 
 
-# **Pipeline:**
+## **Pipeline:**
 
 **1. Converting the bed files into fasta files**
 
