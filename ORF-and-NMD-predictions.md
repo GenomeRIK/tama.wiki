@@ -82,3 +82,9 @@ fasta - The transcript fasta file from the first step
 outfile - The output bed file with CDS regions
 
 
+### **Explanation of Output:**
+
+
+
+
+
