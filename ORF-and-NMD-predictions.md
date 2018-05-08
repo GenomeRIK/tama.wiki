@@ -51,6 +51,8 @@ uniref - Uniref/Uniprot fasta file
 
 orf - ORF fasta file from previous step
 
+Note: This paramter "-num_threads 16" specifices using 16 threads. Please adjust for your system. 
+
 
 ### **4. Parsing the Blastp output file for top hits**
 
