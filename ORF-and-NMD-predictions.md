@@ -26,7 +26,7 @@ bed - this is the bed12 file for the annotation
 outfile - this is the name of the output fasta file
 
 
-**2. Getting open read frames (ORF) from the transcript sequences**
+### **2. Getting open read frames (ORF) from the transcript sequences**
 
 Use tama_orf_seeker.py to get ORF amino acid sequences.
 
@@ -39,7 +39,7 @@ fasta - this is the fasta file for your transcript sequences that you produced i
 outfile - the name of the output fasta file which contains the ORF amino acid sequences
 
 
-**3. Blasting the amino acid sequences against the Uniprot/Uniref protein database**
+### **3. Blasting the amino acid sequences against the Uniprot/Uniref protein database**
 
 Use blastp and a local Uniref database to find protein hits.
 
@@ -52,7 +52,7 @@ uniref - Uniref/Uniprot fasta file
 orf - ORF fasta file from previous step
 
 
-**4. Parsing the Blastp output file for top hits**
+### **4. Parsing the Blastp output file for top hits**
 
 Use tama_orf_blastp_parser.py to parse the results from Blastp.
 
@@ -65,7 +65,7 @@ blastp - output from Blastp in previous step
 outfile - name of output file from parsing
 
 
-**5. Create new bed file with CDS regions**
+### **5. Create new bed file with CDS regions**
 
 Use tama_cds_regions_bed_add.py to create the annotation bed file with CDS regions added.
 
