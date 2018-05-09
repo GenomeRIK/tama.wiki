@@ -16,7 +16,7 @@ This manual assumes that you have run TAMA Collapse or TAMA Merge and now have a
 ==Pipeline:==
 
 
-====1. Converting the bed files into fasta files====
+===1. Converting the bed files into fasta files===
 
 
 Use Bedtools to convert your bed file into a fasta file.
