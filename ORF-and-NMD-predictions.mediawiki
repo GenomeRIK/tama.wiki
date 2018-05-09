@@ -105,7 +105,7 @@ The output of step 5 is a bed file with CDS regions defined by column 7 and 8. C
 
 This is the format of the 4th column:
 
-gene_id;trans_id;gene_name;trans_length_flag;blastp_match_flag;nmd_flag;frame
+'''gene_id;trans_id;gene_name;trans_length_flag;blastp_match_flag;nmd_flag;frame'''
 
 This is an example of a line:
 
