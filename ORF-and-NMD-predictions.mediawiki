@@ -23,7 +23,8 @@ Use Bedtools to convert your bed file into a fasta file.
 
 Example command:
 
-bedtools getfasta -name -split -s -fi ${fasta} -bed ${bed} -fo ${outfile}
+''bedtools getfasta -name -split -s -fi ${fasta} -bed ${bed} -fo ${outfile}''
+
 
 fasta - this is the fasta file for the genome assembly
 
