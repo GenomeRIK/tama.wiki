@@ -12,10 +12,12 @@ This manual assumes that you have run TAMA Collapse or TAMA Merge and now have a
 3. Uniref database files
 
 
+
 ===Pipeline:===
 
 
-1. Converting the bed files into fasta files
+'''1. Converting the bed files into fasta files'''
+
 
 Use Bedtools to convert your bed file into a fasta file.
 
@@ -30,7 +32,8 @@ bed - this is the bed12 file for the annotation
 outfile - this is the name of the output fasta file
 
 
-2. Getting open read frames (ORF) from the transcript sequences
+'''2. Getting open read frames (ORF) from the transcript sequences'''
+
 
 Use tama_orf_seeker.py to get ORF amino acid sequences.
 
