@@ -65,26 +65,30 @@ orf - ORF fasta file from previous step
 Note: This paramter "-num_threads 16" specifices using 16 threads. Please adjust for your system. 
 
 
-4. Parsing the Blastp output file for top hits
+===4. Parsing the Blastp output file for top hits===
+
 
 Use tama_orf_blastp_parser.py to parse the results from Blastp.
 
 Example command:
 
-python tama_orf_blastp_parser.py -b ${blastp} -o ${outfile}
+'''''python tama_orf_blastp_parser.py -b ${blastp} -o ${outfile}'''''
+
 
 blastp - output from Blastp in previous step
 
 outfile - name of output file from parsing
 
 
-5. Create new bed file with CDS regions
+===5. Create new bed file with CDS regions===
+
 
 Use tama_cds_regions_bed_add.py to create the annotation bed file with CDS regions added.
 
 Example command:
 
-python tama_cds_regions_bed_add.py -p ${orf} -a ${bed} -f ${fasta} -o ${outfile}
+'''''python tama_cds_regions_bed_add.py -p ${orf} -a ${bed} -f ${fasta} -o ${outfile}'''''
+
 
 orf - The output file from the previous step
 
@@ -95,7 +99,7 @@ fasta - The transcript fasta file from the first step
 outfile - The output bed file with CDS regions
 
 
-Explanation of Output:
+==Explanation of Output:==
 
 The output of step 5 is a bed file with CDS regions defined by column 7 and 8. Column 7 is the start of the CDS region and column 8 is the end. The 4th column contains the gene ID and transcript ID along with additional information. 
 
