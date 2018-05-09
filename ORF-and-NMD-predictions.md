@@ -94,7 +94,7 @@ gene_id;trans_id;gene_name;trans_length_flag;blastp_match_flag;nmd_flag;frame
 
 This is an example of a line:
 
-1       219     3261    G1;G1.2;R4GIW7;full_length;50_match;prot_ok;F1  40      +       2154    2662    200,0,255       5       98,93,181,107,714       0,1457,1757,2132,2328
+  1       219     3261    G1;G1.2;R4GIW7;full_length;50_match;prot_ok;F1  40      +       2154    2662    200,0,255       5       98,93,181,107,714       0,1457,1757,2132,2328
 
 
 
