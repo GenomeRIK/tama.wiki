@@ -116,15 +116,27 @@ gene_id - G1
 
 trans_id - G1.2
 
-gene_name - R4GIW7
+gene_name - R4GIW7 
 
-trans_length_flag - full_length
+This is the name of the gene in the protein database that had a hit with Blastp.
+
+trans_length_flag - full_length 
+
+Either "full_length" or "5prime_degrade". "5prime_degrade" means that the start codon was not found within the ORF and thus the transcript looks like it is incomplete on the 5' end. "full_length" means that the complete ORF was contained within the transcript. 
 
 blastp_match_flag - 50_match
+
+Possible flags include:
+
+full_match
+90_match
+50_match
+bad_match
+no_hit
+no_orf
 
 nmd_flag - prot_ok
 
 frame - F1
-
 
 
