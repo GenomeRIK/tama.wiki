@@ -114,17 +114,17 @@ This is an example of a line:
 
 '''gene_id -> G1'''
 
-trans_id -> G1.2
+'''trans_id -> G1.2'''
 
-gene_name -> R4GIW7 
+'''gene_name -> R4GIW7 '''
 
 This is the name of the gene in the protein database that had a hit with Blastp.
 
-trans_length_flag -> full_length 
+'''trans_length_flag -> full_length '''
 
 Either "full_length" or "5prime_degrade". "5prime_degrade" means that the start codon was not found within the ORF and thus the transcript looks like it is incomplete on the 5' end. "full_length" means that the complete ORF was contained within the transcript. 
 
-blastp_match_flag -> 50_match
+'''blastp_match_flag -> 50_match'''
 
 Possible flags include:
 
@@ -140,8 +140,8 @@ no_hit - No matches.
 
 no_orf - No ORF predicted.
 
-nmd_flag -> prot_ok
+'''nmd_flag -> prot_ok'''
 
-frame -> F1
+'''frame -> F1'''
 
 
