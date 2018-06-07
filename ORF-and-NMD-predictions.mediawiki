@@ -128,12 +128,12 @@ blastp_match_flag -> 50_match
 
 Possible flags include:
 
-full_match
-90_match
-50_match
-bad_match
-no_hit
-no_orf
+full_match - Complete match of ORF and protein.
+90_match - >90% match. 
+50_match - >50% match.
+bad_match - <50% match.
+no_hit - No matches.
+no_orf - No ORF predicted.
 
 nmd_flag -> prot_ok
 
