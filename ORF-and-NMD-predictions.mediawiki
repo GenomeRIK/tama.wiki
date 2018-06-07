@@ -113,11 +113,18 @@ This is an example of a line:
 
 
 gene_id - G1
+
 trans_id - G1.2
+
 gene_name - R4GIW7
+
 trans_length_flag - full_length
+
 blastp_match_flag - 50_match
+
 nmd_flag - prot_ok
+
 frame - F1
+
 
 
