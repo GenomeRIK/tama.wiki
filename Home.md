@@ -10,6 +10,8 @@ git clone https://github.com/GenomeRIK/tama
 
 Make sure to supply the full path to the scripts when running or add the path to your bash profile. 
 
+You will require Python 2 and the Biopython module to run the scripts. 
+
 See here for links to manuals for specific tools:
 
 [Tama Collapse](https://github.com/GenomeRIK/tama/wiki/Tama-Collapse)
