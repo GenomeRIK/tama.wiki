@@ -10,7 +10,9 @@ git clone https://github.com/GenomeRIK/tama
 
 Make sure to supply the full path to the scripts when running or add the path to your bash profile. 
 
-You will require Python 2 and the Biopython module to run the scripts. 
+You will need: 
+1. Python 2
+2. Biopython module
 
 See here for links to manuals for specific tools:
 
