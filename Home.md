@@ -2,7 +2,7 @@ Welcome to the tama wiki!
 
 This page serves as an introduction to the TAMA package. 
 
-Installation:
+### Installation:
 
 To use the tools in this repository you should create a git clone on your system. To do this, go to the folder where you would like the git clone to be placed and enter this in the command line:
 
