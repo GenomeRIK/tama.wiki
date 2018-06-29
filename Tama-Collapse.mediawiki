@@ -161,6 +161,9 @@ The format is as follows:
   cluster_id      trans_id        strand  a_percent       a_count sequence
   15_25_c10327/1/1176     G60.1   -       85.0    17      TAAAAAAAATCAAAAAAAAA
 
+a_percent is the percent of A's in the 20 nucleotide stretch after the 3' end in the genome.
+a_count is the number of A's in the 20 nucleotide stretch. 
+The sequence shows the 20 nucleotide stretch. 
 
 '''prefix_strand_check.txt'''
 
