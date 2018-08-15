@@ -189,6 +189,15 @@ Format as follows:
   transcript_id  num_clusters    high_coverage   low_coverage    high_quality_percent    low_quality_percent     start_wobble_list       end_wobble_list collapse_sj_start_err   collapse_sj_end_err     collapse_error_nuc
   G14.2          1               100.0           100.0           98.81                   98.81                   0,0,0,0,0               0,0,0,0,0       0,1,2,0,0               2,1,0,0,0               6.T.A>0;0>5M_1D;0>0;0>0
 
+
+''high_coverage'' - Highest coverage from pre-collapse support
+
+''low_coverage'' - Lowest coverage from pre-collapse support
+
+''high_quality_percent'' - Highest identity from pre-collapse support
+
+''low_quality_percent'' - Lowestidentity from pre-collapse support
+
 ''start_wobble_list'' - Range of exon starts from reads supporting this exon start.
 
 ''end_wobble_list'' - Range of exon ends from reads supporting this exon end.
