@@ -225,7 +225,23 @@ Example:
 
 6.T.A
 
+Example of single splice junction error profile:
+6.T.A>5M_1D
 
+This means that 6 base pairs upstream of the splice junction here is a mismatch where T is the nucleotide found in the read for that position and A is the nucleotide found in the reference genome for that position. 
+
+For downstream of the splice junction, there are 5 matching nucleotides and then a 1 nucleotide deletion.
+
+The symbols for this error representations are as such:
+M - Matching nucleotides
+I - Insertion
+D- Deletion
+S - Soft clipping
+H - Hard clipping
+
+This is a modified CIGAR format. For more information on CIGAR string format please see the SAM format guidelines:
+
+https://samtools.github.io/hts-specs/SAMv1.pdf
 
 '''prefix_varcov.txt'''
 
