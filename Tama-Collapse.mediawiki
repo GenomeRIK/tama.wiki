@@ -108,9 +108,9 @@ The Exon/Splice junction threshold is the amount of tolerance for the splice jun
 
 The 3 prime threshold is the amount of tolerance for the 3' end of the transcript for grouping reads to be collapsed.
 
-'''-d D        Flag for merging duplicate transcript groups (default no_merge quits when duplicates are found, merge_dup will merge duplicates)'''
+'''-d D        Flag for merging duplicate transcript groups (default is merge_dup will merge duplicates ,no_merge quits when duplicates are found)'''
 
-When collapsing transcripts, there can be events where different groups of transcript collapse into the same model. I call these duplicate transcript groups. By default TAMA Collapse will not merge these groups during collapsing and will exit the run prematurely with an error output. If you wish to merge these groups, use the merge_dup flag.  
+When collapsing transcripts, there can be events where different groups of transcript collapse into the same model. I call these duplicate transcript groups. By default TAMA Collapse will merge these groups during collapsing (merge_dup). Alternatively you can use "no_merge" so that when TAMA Collapse encounters these events it will exit the run prematurely with an error output. Note that prior to the introduction of LDE (2018/11/28) the default was no_merge. In summary: To merge these groups, use the merge_dup flag. To not merge these groups, use the no_merge flag.   
 
 '''-sj SJ      Use error threshold to prioritize the use of splice junction information from collapsing transcripts(default no_priority, activate with sj_priority)'''
 
