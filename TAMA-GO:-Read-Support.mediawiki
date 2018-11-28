@@ -10,11 +10,11 @@ USAGE:
 
 python tama_read_support_collapse_cluster.py trans_cluster.bed cluster_file output_file
 
-trans_cluster.bed - This is the output file from TAMA Collapse.
+''trans_cluster.bed'' - This is the output file from TAMA Collapse.
 
-cluster_file - This is the cluster file form running clustering with the official Iso-Seq pipelines. For Iso-Seq3 the file will look like "prefix.primer_5p--primer_3p.cluster" for Iso-Seq1 the cluster file will look like "cluster_report.csv". Alternatively, if you did not do clustering and mapped the FLNC directly to the genome then you can use the "trans_cluster.bed" file in for the cluster_file input.
+''cluster_file'' - This is the cluster file form running clustering with the official Iso-Seq pipelines. For Iso-Seq3 the file will look like "prefix.primer_5p--primer_3p.cluster" for Iso-Seq1 the cluster file will look like "cluster_report.csv". Alternatively, if you did not do clustering and mapped the FLNC directly to the genome then you can use the "trans_cluster.bed" file in for the cluster_file input.
 
-output_file - The name that you want the output file to be called. 
+''output_file'' - The name that you want the output file to be called. 
 
 
 OUTPUT:
@@ -40,11 +40,40 @@ The format is as follows (tab delimited):
   read_support_collapse1.txt collapse1   /path/to/file/
   read_support_collapse2.txt collapse2   /path/to/file/
 
-read_support_collapse1.txt - This is the name of the output file from running "tama_read_support_collapse_cluster" on the TAMA Collapse run. 
+read_support_collapse1.tx' - This is the name of the output file from running "tama_read_support_collapse_cluster" on the TAMA Collapse run. 
 
 collapse1 - This is the prefix used in the TAMA Merge run to identify the TAMA Collapse source run
 
-/path/to/file/ - This is the path to the "read_support_collapse1" file. 
+/path/to/file/ - This is the path to the "read_support_collapse1.txt" file. 
+
+
+''output_file'' - The name that you want the output file to be called. 
+
+
+OUTPUT:
+
+The format of the output file is as follows:
+
+  merge_gene_id   merge_trans_id  gene_read_support       trans_read_support      source_prefix   source_trans_line       source_read_line
+  G34     G34.2   8       3       ovary,testes    ovary_G21.2,testes_G26.2        m160315_220438_42149_c100936532550000001823211106101642_s1_p0/121400/26_2480_CCS,m160316_194043_42149_c100936532550000001823211106101647_s1_p0/30762/26_2477_CCS;m160316_064304_42149_c100936532550000001823211106101644_s1_p0/108271/27_2482_CCS
+
+
+''merge_gene_id'' - The gene ID as given in the TAMA Merge output file.
+
+''merge_trans_id'' - The transcript ID as given in the TAMA Merge output file.
+
+''gene_read_support'' - The number of reads supporting this gene. 
+
+''trans_read_support'' - The number of read supporting this transcript. 
+
+''source_prefix'' - A list of the sources supporting this transcript.
+
+''source_trans_line'' - A list of the source transcripts supporting the merged transcript model.
+
+''source_read_line'' - A list of the read names support this merged transcript model. The group of reads supporting each source transcript are delimited by ";". The reads within each group are delmited by ",".The order of the group of reads matches the order given in the "source_trans_line" field. 
+
+
+
 
 
 
