@@ -2,7 +2,7 @@
 This set of tools in TAMA-GO is used to collect all the information regarding supporting reads for each gene/transcript model. 
 
 
-''tama_read_support_collapse_cluster.py''
+'''tama_read_support_collapse_cluster.py'''
 
 To find read support for each TAMA Collapse run use tama_read_support_collapse_cluster.py.
 
@@ -26,7 +26,7 @@ The format of the output file is as follows:
 cluster_line - This field shows the clusters and reads supporting each transcript model. The field is sub-divided using ";" to delimit between cluster groups, ":" to delimit between cluster name and read name, and "," to delimit between reads names. 
 
 
-''tama_read_support_merge_collapse.py''
+'''tama_read_support_merge_collapse.py'''
 
 To find read support for each TAMA Merge run use tama_read_support_merge_collapse.py.
 
