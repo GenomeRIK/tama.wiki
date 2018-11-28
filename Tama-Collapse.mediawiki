@@ -287,17 +287,17 @@ Format as follows:
   cluster_id      lde_flag        scaff_name      start_pos       end_pos strand  num_exons       bad_sj_num_line bad_sj_error_count_line sj_error_profile_idmsh  sj_error_nuc    sj_error_simple cigar
   m54053_170316_122436/64881153/30_577_CCS        lde_fail        Chr1    45296   45933   -       2       1       1>0     0,1,0,0,0>0,0,0,0,0     1D_2M>0 _______D__>__________   229M1D5M1I26M1D2M86N99M1D36M1I56M1D24M1D26M1D42M
 
-lde_flag - Can be lde_pass (passed quality requirments) or lde_fail (failed threshold and removed from further analysis).
+''lde_flag'' - Can be lde_pass (passed quality requirments) or lde_fail (failed threshold and removed from further analysis).
 
-bad_sj_num_line - This is the splice junction number or numbers that did not pass the LDE threshold.
+''bad_sj_num_line'' - This is the splice junction number or numbers that did not pass the LDE threshold.
 
-bad_sj_error_count_line - This shows the number of errors on each side of each splice junction using the same format as 
+''bad_sj_error_count_line'' - This shows the number of errors on each side of each splice junction using the same format as 
 the collapse_error_nuc line in the prefix_trans_report.txt file.
 
-sj_error_profile_idmsh - This shows the breakdown of type and number of errors on each side of each splice junction. Same formatting conventions of bad_sj_error_count_line  except that there are 5 subfields delimited by "," representing insertion,deletions,mismatch,soft_clipping,hard_clipping errors.
+''sj_error_profile_idmsh'' - This shows the breakdown of type and number of errors on each side of each splice junction. Same formatting conventions of bad_sj_error_count_line  except that there are 5 subfields delimited by "," representing insertion,deletions,mismatch,soft_clipping,hard_clipping errors.
 
-sj_error_nuc - This shows a precise view of the errors surrounding each splice junction. Same format conventions as the collapse_error_nuc line in the prefix_trans_report.txt file.
+''sj_error_nuc'' - This shows a precise view of the errors surrounding each splice junction. Same format conventions as the collapse_error_nuc line in the prefix_trans_report.txt file.
 
-sj_error_simple - This shows a simplified view of the errors on each side of each splice junction. The "-ses" argument determines what character is used to represent matches. The default character for "-ses" is "_".
+''sj_error_simple'' - This shows a simplified view of the errors on each side of each splice junction. The "-ses" argument determines what character is used to represent matches. The default character for "-ses" is "_".
 
-cigar - This is the cigar string from the SAM file.
+''cigar'' - This is the cigar string from the SAM file.
