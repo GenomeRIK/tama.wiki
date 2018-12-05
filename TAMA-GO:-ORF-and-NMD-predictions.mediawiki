@@ -32,6 +32,15 @@ bed - this is the bed12 file for the annotation
 
 outfile - this is the name of the output fasta file
 
+The output fasta headers should look like this:
+  >G1;G1.1(+)
+  >G1;G1.2(+)
+  >G1;G1.3(+)
+
+If you are using a newer version of bedtools it may look like this:
+  >G1;G1.1::1:29-2665(+)
+  >G1;G1.2::1:219-3261(+)
+  >G1;G1.3::1:1713-3246(+)
 
 ===2. Getting open read frames (ORF) from the transcript sequences===
 
