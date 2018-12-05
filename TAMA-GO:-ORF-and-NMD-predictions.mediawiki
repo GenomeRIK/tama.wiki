@@ -19,7 +19,7 @@ This manual assumes that you have run TAMA Collapse or TAMA Merge and now have a
 ===1. Converting the bed files into fasta files===
 
 
-Use Bedtools to convert your bed file into a fasta file.
+Use Bedtools to convert your bed file into a fasta file. (Bedtools 2.26.0 or newer)
 
 Example command:
 
@@ -69,7 +69,7 @@ If you used a newer version of bedtools in the first step it may look like this:
 ===3. Blasting the amino acid sequences against the Uniprot/Uniref protein database===
 
 
-Use blastp and a local Uniref database to find protein hits.
+Use blastp and a local Uniref database to find protein hits. (BLAST 2.2.31+ or newer)
 
 Example command:
 
