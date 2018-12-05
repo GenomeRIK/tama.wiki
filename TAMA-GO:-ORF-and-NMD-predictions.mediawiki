@@ -124,6 +124,11 @@ blastp - output from Blastp in previous step
 
 outfile - name of output file from parsing
 
+The output should look like this:
+
+  G1;G1.1 F1      0       719     1       239     R4GL70  90_match        99      32
+  G1;G1.2 F1      369     596     124     198     R4GIW7  50_match        77      66
+  G1;G1.3 F1      0       386     1       128     H9KZN5  90_match        91      65
 
 ===5. Create new bed file with CDS regions===
 
