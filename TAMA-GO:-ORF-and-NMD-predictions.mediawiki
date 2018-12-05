@@ -85,14 +85,14 @@ Note: This paramter "-num_threads 16" specifices using 16 threads. Please adjust
 The individual hit entries in the output file should look like this:
   >E1C721 Uncharacterized protein OS=Gallus gallus GN=LOC425783 PE=4 SV=2
   Length=265
-
+  
    Score = 382 bits (982),  Expect = 4e-136, Method: Compositional matrix adjust.
    Identities = 203/235 (86%), Positives = 209/235 (89%), Gaps = 12/235 (5%)
-  
+    
   Query  17   KSVLAKKSAPPAPLCPQPGPSLPLSPHTMGAVPHLHGAKGERERRSPSPPREATAREGDE  76
               + VLAKKSAPPAPLCPQPGPSLPLSPHTMGAVPHLHGAKGERERRSPSPPREATAREGDE
   Sbjct  31   REVLAKKSAPPAPLCPQPGPSLPLSPHTMGAVPHLHGAKGERERRSPSPPREATAREGDE  90
-
+  
   Query  77   ERQSQRGSGCSELRQNRHHVLCVA---VLCILVLALVAVIVLQRLSCLPPPPFSHVW---  130
               ERQSQRGSGCS+LRQNR  VLCVA   VLCILV  +VAVIVLQR SC P PPFSHV+
   Sbjct  91   ERQSQRGSGCSKLRQNRRCVLCVALCAVLCILVSVVVAVIVLQRPSCPPRPPFSHVYPNT  150
