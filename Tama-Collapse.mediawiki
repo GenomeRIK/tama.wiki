@@ -38,7 +38,7 @@ In order to run TAMA Collapse with the ECC mode, you simply have to use the cap 
 
 GMAP actually uses the splice junction intronic donor-accepter sequences (canonical GT-AG) to "correct" the strand information. So if your mapped transcript has splice junctions which show the reverse complement of the canonical donor-accepter sequences, GMAP will flip the strand in the XS:A? field. The "strand_check" output file from TAMA Collapse contains these instances. 
 
-'''NOTE on mapping''' Please use GMAP or Minimap2 to map your long read transcript data. When running these mappers use the parameter which only outputs the primary aligment. 
+'''NOTE on mapping''' Please use GMAP or Minimap2 to map your long read transcript data. When running these mappers use the parameter which only outputs the primary aligment. If TAMA Collapse mutliple alignments for a read it will not process the read. Please check the read.txt file for these instances.  
 
 For GMAP this is:
 -n 0
