@@ -148,6 +148,8 @@ This is the Threshold for the number of errors that is allowed to occur on each 
 
 '''-b BAM    Use sorted BAM input instead of SAM. To enable this use this parameter "-b BAM". Default is SAM input.'''
 
+'''-log LOG    Turns on/off output of collapsing process. (default on, use log_off to turn off)'''
+
 This argument refers to the LDE output file. It allows you to change the symbol used to represent matches in the sj_error_simple field of the prefix_local_density_error.txt file.  
 
 '''Outputs:'''
