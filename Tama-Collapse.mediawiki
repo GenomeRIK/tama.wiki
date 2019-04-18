@@ -71,6 +71,7 @@ arguments:
   -sjt SJT    Threshold for detecting errors near splice junctions (default is 10bp)
   -lde LDE    Threshold for amount of local density error near splice junctions that is allowed (default is 1000 errors which practically means no threshold is applied)
   -ses SES    Simple error symbol. Use this to pick the symbol used to represent matches in the simple error string for LDE output.
+  -b   BAM    Use BAM instead of SAM
   -log LOG    Turns on/off output of collapsing process. (default on, use log_off to turn off)
 
 Default command would look like this:
@@ -144,6 +145,8 @@ This is the length threshold for the regions to observe for splice junction prio
 This is the Threshold for the number of errors that is allowed to occur on each side of the splice junction within the range specified by the -sjt argument. So for example, if you use the default SJT of 10bp and "-lde 5", then TAMA Collapse would remove all reads with at least one splice junction that has more than 5 errors withing the 10bp region downstream of the a splice junction or upstream of a splice junction. This feature is used to remove mapped reads where the splice junction mapping is likely to be erroneous due to a high local density of errors near the splice junction.  
 
 '''-ses SES    Simple error symbol. Use this to pick the symbol used to represent matches in the simple error string for LDE output.'''
+
+'''-b BAM    Use sorted BAM input instead of SAM. To enable this use this parameter "-b BAM". Default is SAM input.'''
 
 This argument refers to the LDE output file. It allows you to change the symbol used to represent matches in the sj_error_simple field of the prefix_local_density_error.txt file.  
 
