@@ -5,6 +5,8 @@ This set of tools in TAMA-GO is used to split files for parallel processing.
 
 To split mapped and sorted SAM/BAM files for input into TAMA Collapse use tama_mapped_sam_splitter.py.
 
+You can use either SAM or BAM files for splitting but the output will always be SAM. Also make sure to sort your SAM/BAM files prior to splitting as the splitter maintains the sort order while keeping chromosomes intact. Multi-maps to different chromosomes will need to be addressed using TAMA Merge.  
+
 USAGE: 
 
 python tama_mapped_sam_splitter.py sam_file num_output output_prefix
