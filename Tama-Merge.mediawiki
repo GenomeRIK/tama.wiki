@@ -92,7 +92,7 @@ Detailed explanation:
 
 '''prefix.bed'''
 
-This is the main merged annotation file. Transcripts are coloured according to the number of source support for each model. 
+This is the main merged annotation file. Transcripts are coloured according to the source support for each model. Sources are numbered based on the order supplied in the input filelist file. For example the first file named in the filelist file would have its transcripts coloured in red. If a transcript has multiple sources the colour is shown as magenta. 
 
   1 = red
   2 = orange
@@ -103,7 +103,7 @@ This is the main merged annotation file. Transcripts are coloured according to t
   7 = royal blue
   8 = dark blue
   9 = dark purple
-  10 = magenta
+  Multiple Sources = magenta
 
 
 '''prefix_gene_report.txt'''
