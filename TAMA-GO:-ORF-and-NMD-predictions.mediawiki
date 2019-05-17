@@ -152,6 +152,7 @@ outfile - The output bed file with CDS regions
 
  -s include_stop
 
+Including the stop codon in the CDS region is a convention that both UCSC and NCBI use. However, the default for TAMA is to exclude the stop codon since it does not convert into an amino acid and would thus trip up tools that do codon translation. 
 
 ==Explanation of Output:==
 
