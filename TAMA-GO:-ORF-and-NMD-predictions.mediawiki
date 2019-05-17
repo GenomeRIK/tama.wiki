@@ -148,9 +148,9 @@ fasta - The transcript fasta file from the first step
 
 outfile - The output bed file with CDS regions
 
-'''''Note: If you want to include the stop codon in the CDS region add this to the command line:
+'''''Note: If you want to include the stop codon in the CDS region add this to the command line:'''''
 
- "-s include_stop".'''''
+ "-s include_stop"
 
 
 ==Explanation of Output:==
