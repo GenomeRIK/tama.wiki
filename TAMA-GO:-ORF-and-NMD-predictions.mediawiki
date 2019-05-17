@@ -148,7 +148,9 @@ fasta - The transcript fasta file from the first step
 
 outfile - The output bed file with CDS regions
 
-Note: If you want to include the stop codon in the CDS region add this to the command line "-s include_stop".
+'''''Note: If you want to include the stop codon in the CDS region add this to the command line "-s include_stop".'''''
+
+
 ==Explanation of Output:==
 
 The output of step 5 is a bed file with CDS regions defined by column 7 and 8. Column 7 is the start of the CDS region and column 8 is the end. The 4th column contains the gene ID and transcript ID along with additional information. 
