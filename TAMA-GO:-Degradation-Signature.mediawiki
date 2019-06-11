@@ -7,7 +7,7 @@ To run tama_degradation_signature.py you first need to run TAMA Collapse with bo
 
 USAGE: 
 
-python tama_degradation_signature.py -c capped_trans_read.bed -nc nocap_trans_read.bed -o outfile_name
+''python tama_degradation_signature.py -c capped_trans_read.bed -nc nocap_trans_read.bed -o outfile_name''
 
 
 Input explanation:
@@ -43,3 +43,4 @@ The output will look like this:
 
 Note that gene counts should be the same for the capped and no_cap runs. These numbers are shown for trouble shooting in case the wrong input files are used.  
 
+A degradation signature higher than 0.25 is considered high and indicates a large number of degraded products in the sequenced RNA. 
