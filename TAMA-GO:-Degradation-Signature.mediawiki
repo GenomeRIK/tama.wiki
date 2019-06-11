@@ -3,6 +3,14 @@ This tool in TAMA-GO is used to assess degradation signature of cDNA libraries a
 
 [[https://github.com/GenomeRIK/tama/blob/master/images/deg_sig_diagram.png]]
 
+The degradation signature (DegSig) is calculated by counting the number of collapsed transcripts from collapsing with the "no_cap" and collapsing with the "capped" algorithm. 
+
+Formula:
+DegSig = (capped transcripts) - (no cap transcripts) / (capped transcripts)
+
+However, only transcripts from genes with mutliple exons and multiple read support are used. 
+
+
 
 '''tama_degradation_signature.py'''
 
