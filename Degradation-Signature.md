@@ -17,25 +17,25 @@ python tama_degradation_signature.py -c capped_trans_read.bed -nc nocap_trans_re
 
 The output will look like this:
 
-Degradation Signature = 0.41700034321
-Capped multi-exon, multi-read, transcript count = 61187
-No-cap multi-exon, multi-read, transcript count = 35672
-Capped total transcript count = 76518
-No-cap total transcript count = 49544
-Capped single exon trans count = 28755
-No-cap single exon trans count = 15854
-Capped multi exon trans count = 47763
-No-cap multi exon trans count = 33690
-Capped total gene count = 21722
-No-cap total gene count = 21722
-Capped single exon gene count = 11158
-No-cap single exon gene count = 11158
-Capped multi exon gene count = 10564
-No-cap multi exon gene count = 10564
-Capped single exon single read gene count = 9794
-No-cap single exon single read gene count = 9794
-Capped multi exon single read gene count = 2019
-No-cap multi exon single read gene count = 2019
+  Degradation Signature = 0.41700034321
+  Capped multi-exon, multi-read, transcript count = 61187
+  No-cap multi-exon, multi-read, transcript count = 35672
+  Capped total transcript count = 76518
+  No-cap total transcript count = 49544
+  Capped single exon trans count = 28755
+  No-cap single exon trans count = 15854
+  Capped multi exon trans count = 47763
+  No-cap multi exon trans count = 33690
+  Capped total gene count = 21722
+  No-cap total gene count = 21722
+  Capped single exon gene count = 11158
+  No-cap single exon gene count = 11158
+  Capped multi exon gene count = 10564
+  No-cap multi exon gene count = 10564
+  Capped single exon single read gene count = 9794
+  No-cap single exon single read gene count = 9794
+  Capped multi exon single read gene count = 2019
+  No-cap multi exon single read gene count = 2019
 
 
 
