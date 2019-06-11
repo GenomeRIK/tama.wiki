@@ -9,6 +9,9 @@ USAGE:
 
 python tama_degradation_signature.py -c capped_trans_read.bed -nc nocap_trans_read.bed -o outfile_name
 
+
+Input explanation:
+
 ''capped_trans_read.bed'' - This is the trans_read.bed file that was output from the TAMA Collapse capped run.
 
 ''nocap_trans_read.bed'' - This is the trans_read.bed file that was output from the TAMA Collapse no_cap run.
@@ -38,4 +41,5 @@ The output will look like this:
   No-cap multi exon single read gene count = 2019
 
 
+Note that gene counts should be the same for the capped and no_cap runs. These numbers are shown for trouble shooting in case the wrong input files are used.  
 
