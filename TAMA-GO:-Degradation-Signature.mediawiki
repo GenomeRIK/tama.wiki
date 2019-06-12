@@ -12,7 +12,7 @@ DegSig = ((capped transcripts) - (no cap transcripts)) / (capped transcripts)
 
 However, only transcripts from genes with mutliple exons and multiple read support are used. This is done to prevent over-counting relevant transcript models since genes with single read support will not differ in their collapsing and genes with only single exons do not have splice junctions to assess exon cascading.  
 
-Note: The Degradation Signature calculation requires that the TAMA Collapse runs were done on pre-clustered FLNC mapped reads. This is because pre-mapping clustering (as in the official Iso-Seq pipeline) will already collapse a portion of the degraded products into longer reads thus hiding it from TAMA Collapse. So running the Degradation Signature tool on TAMA Collapse runs from cluster/polish reads will result in a lower estimation of degradation. 
+'''Note:''' The Degradation Signature calculation requires that the TAMA Collapse runs were done on pre-clustered FLNC mapped reads. This is because pre-mapping clustering (as in the official Iso-Seq pipeline) will already collapse a portion of the degraded products into longer reads thus hiding it from TAMA Collapse. So running the Degradation Signature tool on TAMA Collapse runs from cluster/polish reads will result in a lower estimation of degradation. 
 
 
 
