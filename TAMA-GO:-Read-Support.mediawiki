@@ -40,7 +40,7 @@ The format is as follows (tab delimited):
   read_support_collapse1.txt collapse1   /path/to/file/
   read_support_collapse2.txt collapse2   /path/to/file/
 
-read_support_collapse1.tx' - This is the name of the output file from running "tama_read_support_collapse_cluster" on the TAMA Collapse run. 
+read_support_collapse1.txt - This is the name of the output file from running "tama_read_support_collapse_cluster" on the TAMA Collapse run. 
 
 collapse1 - This is the prefix used in the TAMA Merge run to identify the TAMA Collapse source run
 
