@@ -12,7 +12,7 @@ python tama_read_support_collapse_cluster.py trans_read.bed cluster_file output_
 
 ''trans_read.bed'' - This is the output file from TAMA Collapse.
 
-''cluster_file'' - This is the cluster file form running clustering with the official Iso-Seq pipelines. For Iso-Seq3 the file will look like "prefix.primer_5p--primer_3p.cluster" for Iso-Seq1 the cluster file will look like "cluster_report.csv". Alternatively, if you did not do clustering and mapped the FLNC directly to the genome then you can use the "trans_cluster.bed" file in for the cluster_file input.
+''cluster_file'' - This is the cluster file form running clustering with the official Iso-Seq pipelines. For Iso-Seq3 the file will look like "prefix.primer_5p--primer_3p.cluster" for Iso-Seq1 the cluster file will look like "cluster_report.csv". Alternatively, if you did not do clustering and mapped the FLNC directly to the genome then you can use the "trans_read.bed" file in for the cluster_file input.
 
 ''output_file'' - The name that you want the output file to be called. 
 
