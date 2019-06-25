@@ -32,7 +32,7 @@ To find read support for each TAMA Merge run use tama_read_support_merge_collaps
 
 USAGE: 
 
-python tama_read_support_merge_collapse.py filelist_file output_file
+'''python tama_read_support_merge_collapse.py filelist_file output_file'''
 
 filelist_file - This is a file that lists all the read support files from the TAMA Collapase runs that were merged during TAMA Merge. 
 
