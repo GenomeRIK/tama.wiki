@@ -1,1 +1,74 @@
-sfgsf
+'''Tools for converting between different file formats'''
+
+This is a set of tools to convert between different file formats. Please note that due to format flexibility these tools may not always work for your specific file. The GTF and GFF file formats have a lot of flexibility which means it is virtually impossible to have a universal GTF/GFF convertor. Please check the converted files to see that they are correct before proceeding with any downstream processing.  
+
+'''tama_convert_bed_gtf_ensembl_no_cds.py'''
+
+To convert a TAMA bed12 file into Ensembl GTF format without CDS represented use tama_read_support_collapse_cluster.py.
+
+USAGE: 
+
+'''python tama_convert_bed_gtf_ensembl_no_cds.py bed_file output_file'''
+
+''bed_file'' - This is the main annotation output file from either TAMA Collapse or TAMA Merge.
+
+''output_file'' - The name that you want the output file to be called. 
+
+
+================================================================================================
+
+'''tama_convert_bed_gtf_ensembl_orf_nmd.py'''
+
+To convert a TAMA bed12 file into Ensembl GTF format with CDS represented use tama_convert_bed_gtf_ensembl_orf_nmd.py. Please note that you must use the output from the TAMA ORF/NMD Predictor tool for this. 
+
+USAGE: 
+
+'''python tama_convert_bed_gtf_ensembl_orf_nmd.py bed_file output_file'''
+
+''bed_file'' - This is the main annotation output file from the TAMA ORF/NMD Predictor tool.
+
+''output_file'' - The name that you want the output file to be called. 
+
+================================================================================================
+
+'''tama_format_gff_to_bed12_cupcake.py'''
+
+To convert a Cupcake GFF file into bed12 format use tama_format_gff_to_bed12_cupcake.py. 
+
+USAGE: 
+
+'''python tama_format_gff_to_bed12_cupcake.py gff_file output_file'''
+
+''gff_file'' - This is the main annotation output file from Cupcake Collapse.
+
+''output_file'' - The name that you want the output file to be called. 
+
+================================================================================================
+
+'''tama_format_gtf_to_bed12_ensembl.py'''
+
+To convert an Ensembl GTF file into bed12 format use tama_format_gtf_to_bed12_ensembl.py. Note: Make sure you use the correct version of the Ensembl GTF annotation. (For example: ftp://ftp.ensembl.org/pub/release-98/gtf/homo_sapiens/Homo_sapiens.GRCh38.98.gtf.gz) 
+
+USAGE: 
+
+'''python tama_format_gtf_to_bed12_ensembl.py gtf_file output_file'''
+
+''gtf_file'' - This is the GTF file from an Ensembl annotation.
+
+''output_file'' - The name that you want the output file to be called. 
+
+================================================================================================
+
+'''tama_format_gtf_to_bed12_stringtie.py'''
+
+To convert a stringtie/cufflinks GTF file into bed12 format use tama_format_gtf_to_bed12_stringtie.py. 
+
+USAGE: 
+
+'''python tama_format_gtf_to_bed12_stringtie.py gtf_file output_file'''
+
+''gtf_file'' - This is the main annotation output file from either Stringtie or Cufflinks.
+
+''output_file'' - The name that you want the output file to be called. 
+
+
