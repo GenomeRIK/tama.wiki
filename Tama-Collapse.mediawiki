@@ -63,6 +63,7 @@ arguments:
               common_ends)
   -c C        Coverage (default 99)
   -i I        Identity (default 85)
+  -icm ICM    Identity calculation method (default ident_cov for including coverage) (alternate is ident_map for excluding hard and soft clipping)
   -a A        5 prime threshold (default 10)
   -m M        Exon/Splice junction threshold (default 10)
   -z Z        3 prime threshold (default 10)
