@@ -134,10 +134,9 @@ python tama_read_support_levels.py -f filelist.txt -o tama_merge_merge -m merge.
 
 
 =====================================================================================
-=====================================================================================
+'''DEPRECATED TOOLS BELOW'''
 =====================================================================================
 
-'''DEPRECATED TOOLS BELOW'''
 
 '''tama_read_support_collapse_cluster.py'''
 
