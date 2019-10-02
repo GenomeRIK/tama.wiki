@@ -90,7 +90,7 @@ The format is as follows:
 python tama_read_support_levels.py -f filelist.txt -o tama_collapse_cluster -m trans_read.bed
 
 -------------------------------------------------------------------------------------
--------------------------------------------------------------------------------------
+
 
 '''Generating read support for TAMA Collapse run where FLNC reads were used'''
 
