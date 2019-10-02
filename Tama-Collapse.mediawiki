@@ -108,7 +108,7 @@ Identity is defined as the number of bases of the read that match the bases of t
 
 '''-icm ICM        Identity calculation method (default ident_cov for including coverage) (alternate is ident_map for excluding hard and soft clipping)'''
 
-There are two Identity calculation methods. The default (ident_cov) is to include the clipped sequence ends as mismatches. This means that if the coverage for a mapped read is 95%, then the identity cannot be higher than 95%. The second method (ident_map) is to only assess the non-clipped mapped region. This means that even with a coverage of 95%, the identity can still be 100% if the non-clipped mapped region has all base pairs matching the reference genome assembly.   
+There are two Identity calculation methods. The default (ident_cov) is to include the clipped sequence ends as mismatches. This means that if the coverage for a mapped read is 95%, then the identity cannot be higher than 95%. The second method (ident_map) is to only assess the non-clipped mapped region. This means that even with a coverage of 95%, the identity can still be 100% if the non-clipped mapped region has all base pairs matching the reference genome assembly. The second method (ident_map) is useful in cases where the adapter sequences were not trimmed (ie Nanopore reads without adapter trimming).   
 
 '''-a A        5 prime threshold (default 10)'''
 
