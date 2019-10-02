@@ -43,7 +43,7 @@ Use "read_support" for getting the read support of each transcript model generat
 
 '''-m M'''
 
-The mergefile can either be the "trans_read.bed" from TAMA Collapse or the "merge.txt" file from TAMA Merge. If you want to generate the read support file that is not the product of merging (ie TAMA Collapse run on mapped FLNC), you can use "no_merge" here to indicate there is no merge file. Note that this means there can only be one file in the filelist file. 
+The mergefile can either be the "trans_read.bed" from TAMA Collapse or the "merge.txt" file from TAMA Merge. If you want to generate a read support file for a file that is not the product of merging (ie TAMA Collapse run on mapped FLNC), you can use "no_merge" here to indicate there is no merge file. Note that this means there can only be one file in the filelist file. 
 
 '''-o O'''
 
@@ -57,24 +57,20 @@ Ignore duplicate read name warning with -d dup_ok, default is to flag duplicates
 
 Cupcake flag indicates that merge file is from cupcake output. Use -cc cupcake to turn on. Default is TAMA output (-cc tama).
 
-USAGE: 
 
-'''python tama_read_support_levels.py -f filelist -o prefix -m mergefile'''
+'''Outputs: '''
 
-''trans_read.bed'' - This is the output file from TAMA Collapse.
+  read_support.txt
 
-''cluster_file'' - This is the cluster file form running clustering with the official Iso-Seq pipelines. For Iso-Seq3 the file will look like "prefix.primer_5p--primer_3p.cluster" for Iso-Seq1 the cluster file will look like "cluster_report.csv". Alternatively, if you did not do clustering and mapped the FLNC directly to the genome then you can use the "trans_read.bed" file in for the cluster_file input.
+Detailed explanation:
 
-''output_file'' - The name that you want the output file to be called. 
+'''read_support.txt'''
 
+This contains the read support information for each transcript model. 
+The format is as follows:
 
-OUTPUT:
-
-The format of the output file is as follows:
-  gene_id trans_id        gene_num_reads  trans_num_reads cluster_line
-  G1      G1.1    5       1       4_c18833:m160316_194043_42149_c100936532550000001823211106101647_s1_p0/27978/2288_50_CCS
-
-cluster_line - This field shows the clusters and reads supporting each transcript model. The field is sub-divided using ";" to delimit between cluster groups, ":" to delimit between cluster name and read name, and "," to delimit between reads names. 
+  merge_gene_id   merge_trans_id  gene_read_count trans_read_count        source_line     support_line
+  G1      G1.1    521     3       1       1:m64012_181221_231243/81005164/ccs,m64012_181221_231243/98568367/ccs,m64012_181221_231243/6686664/ccs
 
 
 
