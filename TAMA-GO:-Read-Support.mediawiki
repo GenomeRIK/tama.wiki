@@ -38,7 +38,7 @@ Use "cluster" for getting the read support of each transcript model in a TAMA co
 Use "trans_read" for getting the read support of each transcript model generated from a TAMA Merge run that merged the outputs from TAMA Collapse runs. "trans_read" is the file type of the "trans_read.bed" that is generated from TAMA Collapse runs. 
 
 Use "read_support" for getting the read support of each transcript model generated from a TAMA Merge run that merged multiple merged annotations. "read_support" is the file type for the file that is produced from "tama_read_support_levels.py".
- 
+
 
 '''-m M'''
 
