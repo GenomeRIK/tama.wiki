@@ -30,6 +30,7 @@ The filelist file contains the name of the files from which you want to pull rea
   1       source_file_1.txt     trans_read
   2       source_file_2.txt     trans_read
 
+Note: Do not include the header "source_name    source_file    file_type" in the filelist file. 
 
 File types accepted are "cluster", "trans_read", and "read_support". 
 
