@@ -1,1 +1,63 @@
-sfsfsdf
+
+This set of tools in TAMA-GO is used to filter out transcript models that may represent transcriptional noise or sample contamination. 
+
+
+'''tama_remove_polya_models_levels.py'''
+
+To remove transcript models with genomic poly-A stretches immediately following the 3' end of the transcript model use tama_remove_polya_models_levels.py. Transcript models with 3' genomic poly-A stretches are likely to be the result of either internal priming or genomic contamination. 
+
+usage: tama_remove_polya_models_levels.py [-h] [-f F] [-m M] [-o O] [-d D] [-cc CC]
+
+optional arguments:
+  -h, --help  show this help message and exit
+  -b B        Annotation bed file
+  -f F        Filelist file with Poly-A file names
+  -r R        Read support file
+  -o O        Output prefix (required)
+  -p P        Percent poly-A threshold (default of 75.0)
+  -l L        Level of removal (gene or transcript level)
+  -a A        Remove all models with Poly-A (all_polya or singleton_polya). Default is singleton_polya.
+  -k K        Keep all multi-exon models (keep_multi or remove_multi)
+
+
+Default command would look like this: 
+
+python tama_remove_polya_models_levels.py -b bed -f filelist -r readsupport -o prefix 
+
+Detailed explanation of arguments:
+
+'''-b B'''
+
+The bed file is the annotation bed file that is the main output of either TAMA Collapse or TAMA Merge.
+
+'''-f F'''
+
+The filelist file contains the names of the poly-A files that are the output from TAMA Collapse runs.
+
+  source_name    source_file
+  1       polya.txt
+
+
+Note: Do not include the header "source_name    source_file" in the filelist file. 
+
+'''-r R'''
+
+The readsupport file is the output file from running tama_read_support_levels.py on the the output of the TAMA Collapse run or the TAMA Merge run. 
+
+
+
+'''Outputs: '''
+
+  read_support.txt
+
+Detailed explanation:
+
+'''read_support.txt'''
+
+This contains the read support information for each transcript model. 
+The format is as follows:
+
+  merge_gene_id   merge_trans_id  gene_read_count trans_read_count        source_line     support_line
+  G1      G1.1    521     3       1       1:m64012_181221_231243/81005164/ccs,m64012_181221_231243/98568367/ccs,m64012_181221_231243/6686664/ccs
+
+-------------------------------------------------------------------------------------
