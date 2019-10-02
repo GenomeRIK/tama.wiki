@@ -73,9 +73,61 @@ The format is as follows:
   G1      G1.1    521     3       1       1:m64012_181221_231243/81005164/ccs,m64012_181221_231243/98568367/ccs,m64012_181221_231243/6686664/ccs
 
 
+'''Examples of usage'''
+
+'''Generating read support for TAMA Collapse run where Cluster/Polish reads were used'''
+
+'''Filelist.txt'''
+
+  cluspol       cluster_report.csv     cluster
+
+'''Command'''
+
+python tama_read_support_levels.py -f filelist.txt -o tama_collapse_cluster -m trans_read.bed
 
 
-===================================================================
+'''Generating read support for TAMA Collapse run where FLNC reads were used'''
+
+'''Filelist.txt'''
+
+  flnc       trans_read.bed     trans_read
+
+'''Command'''
+
+python tama_read_support_levels.py -f filelist.txt -o tama_collapse_flnc -m no_merge
+
+
+'''Generating read support for TAMA Merge run where TAMA Collapse annotations were merged'''
+
+'''Filelist.txt'''
+
+  flnc_a       a_trans_read.bed     trans_read
+  flnc_b       b_trans_read.bed     trans_read
+  flnc_c       c_trans_read.bed     trans_read
+
+'''Command'''
+
+python tama_read_support_levels.py -f filelist.txt -o tama_merge_collapse -m merge.txt
+
+
+'''Generating read support for TAMA Merge run where TAMA Merge annotations were merged'''
+
+First you need to generate read support files from all the TAMA Merge annotations that were used in this TAMA Merge annotation. 
+
+'''Filelist.txt'''
+
+  merge_a       a_read_support.txt     read_support
+  merge_b       b_read_support.txt     read_support
+  merge_c       c_read_support.txt     read_support
+
+'''Command'''
+
+python tama_read_support_levels.py -f filelist.txt -o tama_merge_merge -m merge.txt
+
+
+
+
+=====================================================================================
 
 
 '''DEPRECATED TOOLS BELOW'''
