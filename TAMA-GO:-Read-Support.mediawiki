@@ -29,7 +29,7 @@ cluster_line - This field shows the clusters and reads supporting each transcrip
 
 
 
-''''DEPRECATED TOOLS''''
+'''DEPRECATED TOOLS BELOW'''
 
 '''tama_read_support_collapse_cluster.py'''
 
