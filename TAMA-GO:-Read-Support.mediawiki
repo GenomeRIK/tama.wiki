@@ -72,8 +72,11 @@ The format is as follows:
   merge_gene_id   merge_trans_id  gene_read_count trans_read_count        source_line     support_line
   G1      G1.1    521     3       1       1:m64012_181221_231243/81005164/ccs,m64012_181221_231243/98568367/ccs,m64012_181221_231243/6686664/ccs
 
+=====================================================================================
+
 
 '''Examples of usage'''
+=====================================================================================
 
 '''Generating read support for TAMA Collapse run where Cluster/Polish reads were used'''
 
@@ -85,6 +88,7 @@ The format is as follows:
 
 python tama_read_support_levels.py -f filelist.txt -o tama_collapse_cluster -m trans_read.bed
 
+=====================================================================================
 
 '''Generating read support for TAMA Collapse run where FLNC reads were used'''
 
@@ -96,6 +100,7 @@ python tama_read_support_levels.py -f filelist.txt -o tama_collapse_cluster -m t
 
 python tama_read_support_levels.py -f filelist.txt -o tama_collapse_flnc -m no_merge
 
+=====================================================================================
 
 '''Generating read support for TAMA Merge run where TAMA Collapse annotations were merged'''
 
@@ -109,6 +114,7 @@ python tama_read_support_levels.py -f filelist.txt -o tama_collapse_flnc -m no_m
 
 python tama_read_support_levels.py -f filelist.txt -o tama_merge_collapse -m merge.txt
 
+=====================================================================================
 
 '''Generating read support for TAMA Merge run where TAMA Merge annotations were merged'''
 
@@ -128,7 +134,8 @@ python tama_read_support_levels.py -f filelist.txt -o tama_merge_merge -m merge.
 
 
 =====================================================================================
-
+=====================================================================================
+=====================================================================================
 
 '''DEPRECATED TOOLS BELOW'''
 
