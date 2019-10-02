@@ -2,6 +2,33 @@
 This set of tools in TAMA-GO is used to collect all the information regarding supporting reads for each gene/transcript model. 
 
 
+'''tama_read_support_levels.py'''
+
+To generate a file containing read support for each transcript use tama_read_support_levels.py. This is a versatile tool which provides read support/count information for different levels of processing. It can be used to find read support for clustered reads, for collapse transcript models, and for merged transcript models. 
+
+USAGE: 
+
+'''python tama_read_support_levels.py -f filelist -o prefix -m mergefile'''
+
+''trans_read.bed'' - This is the output file from TAMA Collapse.
+
+''cluster_file'' - This is the cluster file form running clustering with the official Iso-Seq pipelines. For Iso-Seq3 the file will look like "prefix.primer_5p--primer_3p.cluster" for Iso-Seq1 the cluster file will look like "cluster_report.csv". Alternatively, if you did not do clustering and mapped the FLNC directly to the genome then you can use the "trans_read.bed" file in for the cluster_file input.
+
+''output_file'' - The name that you want the output file to be called. 
+
+
+OUTPUT:
+
+The format of the output file is as follows:
+  gene_id trans_id        gene_num_reads  trans_num_reads cluster_line
+  G1      G1.1    5       1       4_c18833:m160316_194043_42149_c100936532550000001823211106101647_s1_p0/27978/2288_50_CCS
+
+cluster_line - This field shows the clusters and reads supporting each transcript model. The field is sub-divided using ";" to delimit between cluster groups, ":" to delimit between cluster name and read name, and "," to delimit between reads names. 
+
+
+
+
+
 ''''DEPRECATED TOOLS''''
 
 '''tama_read_support_collapse_cluster.py'''
