@@ -102,3 +102,76 @@ This file shows the the genomic poly-A signal for each read that was filtered ou
 This is a bed12 file of all the removed transcript models.
 
 -------------------------------------------------------------------------------------
+
+
+
+'''tama_remove_single_read_models_levels.py'''
+
+To remove transcript models with only single read support or only single source support use tama_remove_polya_models_levels.py. This tool allows you to remove singleton models which may be transcriptional noise, genomic contamination, or PCR artifacts. 
+
+usage: tama_remove_single_read_models_levels.py [-h] [-b B] [-r R] [-o O] [-l L] [-k K] [-s S]
+
+optional arguments:
+  -h, --help  show this help message and exit
+  -b B        Annotation bed file
+  -r R        Read support file
+  -o O        Output prefix (required)
+  -l L        Level of removal (gene or transcript level)(default is gene level)
+  -k K        Keep all multi-exon models (keep_multi or remove_multi)(default is remove_multi)
+  -s S        Requires models to have support from at least this number of sources. Default is 1
+
+
+Default command would look like this: 
+
+python tama_remove_single_read_models_levels.py -b bed  -r readsupport -o prefix 
+
+Detailed explanation of arguments:
+
+'''-b B'''
+
+The bed file is the annotation bed file that is the main output of either TAMA Collapse or TAMA Merge.
+
+
+'''-r R'''
+
+The readsupport file is the output file from running tama_read_support_levels.py on the the output of the TAMA Collapse run or the TAMA Merge run. 
+
+'''-o O'''
+
+This is the output prefix. The prefix will be used to create the output file names. 
+
+
+'''-l L'''
+
+Level of removal (gene or transcript level). Gene level will only remove genes with a single read, transcript level will remove all singleton transcripts. 
+
+
+'''-k K'''
+
+Keep all multi-exon models (keep_multi or remove_multi)(default is remove_multi). "remove_multi" will allow the tool to remove multiple exon transcript models if they have only a single read support. "keep_multi" will keep all multiple exon transcript models regardless of the number of supporting reads. 
+
+
+
+'''Outputs: '''
+
+  annotation.bed
+  singleton.bed
+  singleton_report.txt
+
+Detailed explanation:
+
+'''annotation.bed'''
+
+This is filtered annotation file in bed12 format. 
+
+'''singleton.bed'''
+
+This is a bed12 file with all the removed transcript models.
+
+'''singleton_report.txt'''
+
+This is a report file which shows the mapping of gene and transcript ID's from the pre-filtered to the filtered annotation file. It also shows the read support on gene and transcript level. 
+ 
+  old_gene_id     old_trans_id    source_line     num_reads       new_gene_id     new_trans_id    num_exons
+  G1      G1.1    a,b     6       G1      G1.1    1
+  G1      G1.2    b       6       G1      removed_transcript      1
