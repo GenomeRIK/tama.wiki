@@ -15,9 +15,9 @@ optional arguments:
   -r R        Read support file
   -o O        Output prefix (required)
   -p P        Percent poly-A threshold (default of 75.0)
-  -l L        Level of removal (gene or transcript level)
-  -a A        Remove all models with Poly-A (all_polya or singleton_polya). Default is singleton_polya.
-  -k K        Keep all multi-exon models (keep_multi or remove_multi)
+  -l L        Level of removal (gene or transcript level)(default is gene level)
+  -a A        Remove all models with Poly-A (all_polya or singleton_polya)(default is singleton_polya)
+  -k K        Keep all multi-exon models (keep_multi or remove_multi)(default is remove_multi)
 
 
 Default command would look like this: 
@@ -44,20 +44,61 @@ Note: Do not include the header "source_name    source_file" in the filelist fil
 
 The readsupport file is the output file from running tama_read_support_levels.py on the the output of the TAMA Collapse run or the TAMA Merge run. 
 
+'''-o O'''
+
+This is the output prefix. The prefix will be used to create the output file names. 
+
+'''-p P'''
+
+Percent poly-A threshold (default of 75.0). If the model has a genomic poly-A stretch that is greater than this threshold, it is treated as a noise model. 
+
+'''-l L'''
+
+Level of removal (gene or transcript level). This determines under what conditions to remove a transcript model. Default is gene level. Gene level means it will only remove genes with only one transcript which shows genomic poly-A. Thus if a gene has multiple transcripts not of its transcript models will not be removed even if one or more transcripts have genomic poly-A. Transcript level means any transcript with genomic poly-A will be removed. The reason for removing on gene level is that there could be genes with real genomic poly-A such as processed pseudogenes. 
+
+'''-a A'''
+
+Remove all models with Poly-A (all_polya or singleton_polya). Default is singleton_polya. "singleton_polya" means that only transcript models with single read support and genomic poly-A will be removed.
+"all_polya" means that transcript models with multiple read support of which all have genomic poly-A will be removed. The reason for the different algorithms is that sometimes multiple read support for a model will be interpreted as a true model (singleton_polya) and sometimes it will be interpreted as the result of PCR artifacts (all_polya). 
+
+'''-k K'''
+
+Keep all multi-exon models (keep_multi or remove_multi)(default is remove_multi). "remove_multi" will allow the tool to remove multiple exon transcript models if they have genomic poly-A. "keep_multi" will keep all multiple exon transcript models even if they have genomic poly-A. The reason to keep multiple exon models with genomic poly-A is because they represent real transcripts but may be 3' truncated. This rescues gene counts.
 
 
 '''Outputs: '''
 
-  read_support.txt
+  annotation.bed
+  polya_report.txt
+  polya_support.txt
+  trash_polya.bed
 
 Detailed explanation:
 
-'''read_support.txt'''
+'''annotation.bed'''
 
-This contains the read support information for each transcript model. 
-The format is as follows:
+This is filtered annotation file in bed12 format. 
 
-  merge_gene_id   merge_trans_id  gene_read_count trans_read_count        source_line     support_line
-  G1      G1.1    521     3       1       1:m64012_181221_231243/81005164/ccs,m64012_181221_231243/98568367/ccs,m64012_181221_231243/6686664/ccs
+
+'''polya_report.txt'''
+
+This is a report file which shows the mapping of gene and transcript ID's from the pre-filtered to the filtered annotation file. It also shows the read support on gene and transcript level. 
+
+  old_gene_id     old_trans_id    source_line     num_reads       new_gene_id     new_trans_id    num_exons
+  G1      G1.1    a,b     6       G1      G1.1    10
+  G1      G1.2    a,b     6       G1      G1.2    10
+
+'''polya_support.txt'''
+
+This file shows the the genomic poly-A signal for each read that was filtered out. 
+
+  trans_id        source  read_id source_trans_id strand  percent_polya   a_count polya_seq
+  G1.114  a       m64012_181221_231243/79037480/ccs       G1.59   -       75.0    15      GAAAGAAAAAGAAAAGAAAT
+  G1.114  a       m64012_181221_231243/94699746/ccs       G1.59   -       75.0    15      GGAAAGAAAAAGAAAAGAAA
+
+
+'''trash_polya.bed'''
+
+This is a bed12 file of all the removed transcript models.
 
 -------------------------------------------------------------------------------------
