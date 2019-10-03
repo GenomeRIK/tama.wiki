@@ -55,7 +55,7 @@ This script collapses mapped transcript models
 
 arguments:
   -h, --help  show this help message and exit
-  -s S        Sorted sam file (required)
+  -s S        Sorted sam/bam file (required)(if using BAM file please use -b BAM flag as well)
   -f F        Fasta file (required)
   -p P        Output prefix (required)
   -x X        Capped flag: capped or no_cap
