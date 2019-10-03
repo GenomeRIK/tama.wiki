@@ -98,15 +98,30 @@ This file shows the details of each read involved in a gene swap. "all_gene_line
   m64012_181221_231243/103351668/ccs      2       polish:G1,flnc:G29636   1:14359-201270,12:14474-32818   polish:G1.1,flnc:G29636.28
 
 
-'''polya_support.txt'''
+'''prefix_diff_trans.txt'''
 
-This file shows the the genomic poly-A signal for each read that was filtered out. 
+This file shows the details of each read involved in a transcript swap. 
 
-  trans_id        source  read_id source_trans_id strand  percent_polya   a_count polya_seq
-  G1.114  a       m64012_181221_231243/79037480/ccs       G1.59   -       75.0    15      GAAAGAAAAAGAAAAGAAAT
-  G1.114  a       m64012_181221_231243/94699746/ccs       G1.59   -       75.0    15      GGAAAGAAAAAGAAAAGAAA
+  read_id alt_trans_diff_count    alt_diff_trans_id_list_line     alt_trans_id_list_line  ref_trans_id_list_line
+  m64012_181221_231243/65014367/ccs       1       G1.1    G1.1    G1.182
+  m64012_181221_231243/84937275/ccs       1       G1.1    G1.1    G1.43
 
 
-'''trash_polya.bed'''
+'''prefix_diff_one_source_genes.txt'''
 
-This is a bed12 file of all the removed transcript models.
+This file shows the genes which occur in only one of the two TAMA Collapse runs despite the supporting read being used in both pipelines.
+
+  merge_source    merge_gene_id
+  flnc    G97591
+  flnc    G151641
+
+'''prefix_diff_one_source_trans.txt'''
+
+This file shows the transcripts which occur in only one of the two TAMA Collapse runs despite the supporting read being used in both pipelines.
+
+  merge_source    merge_trans_id
+  flnc    G143950.83
+  flnc    G161009.42
+  flnc    G50280.13
+
+
