@@ -6,7 +6,7 @@ This set of tools in TAMA-GO is used to collect all the information regarding su
 
 To generate a file containing read support for each transcript use tama_read_support_levels.py. This is a versatile tool which provides read support/count information for different levels of processing. It can be used to find read support for clustered reads, for collapse transcript models, and for merged transcript models. 
 
-usage: tama_read_support_levels.py [-h] [-f F] [-m M] [-o O] [-d D] [-cc CC]
+usage: tama_read_support_levels.py [-h] [-f F] [-m M] [-o O] [-d D] [-mt MT]
 
 optional arguments:
   -h, --help  show this help message and exit
@@ -14,7 +14,7 @@ optional arguments:
   -m M        Merge.txt file from after merging. Use "no_merge" if there is no merge file
   -o O        Output file prefix
   -d D        Ignore duplicate read name warning with -d dup_ok, default is to flag duplicates and terminate early.
-  -cc CC        Cupcake flag indicates that merge file is from cupcake output. Use -cc cupcake to turn on. Default is TAMA output.
+  -mt MT      Merge type flag indicates the type of merge file used. Use -mt cupcake for cupcake file. Default is TAMA merge output.
 
 Default command would look like this: 
 
@@ -53,9 +53,9 @@ This is the prefix used for the file naming of all the output files.
 
 Ignore duplicate read name warning with -d dup_ok, default is to flag duplicates and terminate early. Read ID's should be unique. If you have duplicate read ID's in the source files, this may indicate an issue with the source files. 
 
-'''-cc CC'''
+'''-mt MT'''
 
-Cupcake flag indicates that merge file is from cupcake output. Use -cc cupcake to turn on. Default is TAMA output (-cc tama).
+Merge type flag indicates the type of merge file used. Use "-mt cupcake" for cupcake file. Use "-mt filter" for report files produced from tama_remove_polya_models_levels.py or tama_remove_single_read_models_levels.py. Default is TAMA merge output.
 
 
 '''Outputs: '''
