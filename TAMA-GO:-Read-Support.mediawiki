@@ -60,11 +60,11 @@ Merge type flag indicates the type of merge file used. Use "-mt cupcake" for cup
 
 '''Outputs: '''
 
-  read_support.txt
+  prefix_read_support.txt
 
 Detailed explanation:
 
-'''read_support.txt'''
+'''prefix_read_support.txt'''
 
 This contains the read support information for each transcript model. 
 The format is as follows:
