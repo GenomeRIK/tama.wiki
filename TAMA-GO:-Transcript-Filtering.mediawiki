@@ -1,6 +1,8 @@
 
 This set of tools in TAMA-GO is used to filter out transcript models that may represent transcriptional noise or sample contamination. 
 
+Note: if you are running these tools in series make sure to use the same source name in the generated read support file as is provided in the filelist file. The source names are important for keeping track of where reads come from. They also prevent issues with non-unique read ID's across sequencing runs. 
+
 
 '''tama_remove_polya_models_levels.py'''
 
