@@ -6,7 +6,7 @@ This set of tools in TAMA-GO is used to filter out transcript models that may re
 
 To remove transcript models with genomic poly-A stretches immediately following the 3' end of the transcript model use tama_remove_polya_models_levels.py. Transcript models with 3' genomic poly-A stretches are likely to be the result of either internal priming or genomic contamination. 
 
-usage: tama_remove_polya_models_levels.py [-h] [-f F] [-m M] [-o O] [-d D] [-cc CC]
+usage: tama_remove_polya_models_levels.py [-h] [-b B] [-f F] [-r R] [-o O] [-p P] [-l L] [-a A] [-k K]
 
 optional arguments:
   -h, --help  show this help message and exit
