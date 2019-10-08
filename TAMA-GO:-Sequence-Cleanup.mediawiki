@@ -10,24 +10,22 @@ To remove poly-A tail sequences from the FLNC fasta files use tama_read_support_
 
 Instructions for Teloprime Iso-Seq data:
 Primer sequences (ie primers.fasta)(may need to change header depending on software version):
-
->primer_5p
-TGGATTGATATGTAATACGACTCACTATAG
-
->primer_3p
-AAAAAAAAAAAAAAAAAACGCCTGAGA
+  >primer_5p
+  TGGATTGATATGTAATACGACTCACTATAG
+  >primer_3p
+  AAAAAAAAAAAAAAAAAACGCCTGAGA
 
 Run LIMA depending on the version you are using (for IsoSeq3 3.2):
-lima --isoseq --dump-clips --no-pbi --peek-guess -j 24 ccs.bam primers.fasta demux.bam   
+  lima --isoseq --dump-clips --no-pbi --peek-guess -j 24 ccs.bam primers.fasta demux.bam   
 
 Run refine without the "--require-polya" argument (for IsoSeq3 3.2):
-isoseq3 refine output.5p--3p.bam primers.fasta flnc.bam
+  isoseq3 refine output.5p--3p.bam primers.fasta flnc.bam
 
 Convert flnc.bam file into a fasta file:
-bamtools convert -format fasta -in flnc.bam  > flnc.fa
+  bamtools convert -format fasta -in flnc.bam  > flnc.fa
 
 Run tama_flnc_polya_cleanup.py to remove remaining 3' poly-A tails:
-python tama_flnc_polya_cleanup.py -f flnc.fa -p prefix
+  python tama_flnc_polya_cleanup.py -f flnc.fa -p prefix
 
 The resulting fasta file is now ready for genome mapping. 
 
