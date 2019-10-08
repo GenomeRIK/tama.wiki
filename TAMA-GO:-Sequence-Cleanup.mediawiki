@@ -13,6 +13,7 @@ Primer sequences (ie primers.fasta)(may need to change header depending on softw
 
 >primer_5p
 TGGATTGATATGTAATACGACTCACTATAG
+
 >primer_3p
 AAAAAAAAAAAAAAAAAACGCCTGAGA
 
