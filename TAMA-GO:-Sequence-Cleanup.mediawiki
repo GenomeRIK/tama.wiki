@@ -6,6 +6,8 @@ This set of tools in TAMA-GO is used to clean up sequences. Right now there is o
 
 To remove poly-A tail sequences from the FLNC fasta files use tama_read_support_levels.py. This tool is used to remove the poly-A tails left in the FLNC fasta files after running IsoSeq3 Refine without the "--require-polya" parameter. If you have Iso-Seq data generated from cDNA libraries prepared with the Teloprime kit, you should not use the "--require-polya" parameter. Using the "--require-polya" parameter will remove many reads due to an issue with the Teloprime 3' primer sequence and the way LIMA works. Instead you should run default Refine and then clean up the remaining Poly-A tails using this tool.
 
+-----
+
 Instructions for Teloprime Iso-Seq data:
 Primer sequences (ie primers.fasta)(may need to change header depending on software version):
 >primer_5p
@@ -25,7 +27,9 @@ bamtools convert -format fasta -in flnc.bam  > flnc.fa
 Run tama_flnc_polya_cleanup.py to remove remaining 3' poly-A tails:
 python tama_flnc_polya_cleanup.py -f flnc.fa -p prefix
 
+The resulting fasta file is now ready for genome mapping. 
 
+-----
 
 In order to convert the FLNC BAM file into a fasta file you can use this command:
 bamtools convert -format fasta -in bam_file  > fasta_file
