@@ -79,10 +79,13 @@ Default command would look like this:
 
 python tama_collapse.py -s mapped_reads.sam -f genome.fa -p prefix -x capped
 
-'''Note:''' 
+'''Note on running TAMA Collapse:''' 
 
-The SAM file should be sorted and should not be compressed into BAM.
-The fasta file input should be for the genome assembly that was used to create the SAM file. This tool is very memory greedy. If it is running out of memory on your system please let me know and I will optimize it further for memory usage. 
+The SAM file should be sorted. If it is compressed into a BAM file please use -b BAM to indicate this in the command. 
+The fasta file input should be for the genome assembly that was used to create the SAM file. This tool is very memory greedy. If you are running a TAMA Collapse run on more than 500k reads it is probably better to split the sam file using tama_mapped_sam_splitter.py. See this page for directions:
+https://github.com/GenomeRIK/tama/wiki/TAMA-GO:-Split-Files
+
+You can merge the resulting bed12 files using TAMA Merge (with no wobble) and the transcript and gene models will be identical to running TAMA Collapse on the whole SAM file. 
 
 '''Detail explanation of optional arguments:'''
 
