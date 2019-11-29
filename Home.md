@@ -70,8 +70,7 @@ More information can be found here:
 **2. Classify**
 
 This step uses the fasta file from the first step to do several things: remove adapters, remove poly-A tails, and remove artificial concatemers. The end result is a fasta file with the transcript sequence represented from 5' to 3' with no adapters or poly-A tails. It is important to note that this step requires the adapter sequences used during library preparation. In the SMRT Portal (GUI version) software you currently cannot choose the adapter sequences and the official adapater sequences are used by default. However, in the command line version (Tofu), you can supply your own fasta file with adapter sequences. Thus if you used different adapter sequences (i.e. 5' cap selection kits), you will need to run the command line version. 
-More information can be found here:
-[Iso-Seq Classify](https://github.com/PacificBiosciences/cDNA_primer/wiki/RS_IsoSeq-%28v2.3%29-Tutorial-%231.-Getting-full-length-reads) 
+
 
 **3. Iterative Clustering for Error correction (ICE)**
 
