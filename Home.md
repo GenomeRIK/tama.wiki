@@ -57,34 +57,30 @@ The tools for getting CCS, FLNC, and Polished reads are available from the PacBi
 
 **Detailed explanations of Iso-Seq pipeline:**
 
-**1. Primary error correction, aka Circular Consensus Sequence (CCS) calling**
+**1. Circular Consensus Sequence (CCS) calling**
 
-This is the very first step in processing raw Iso-Seq data. Currently, there are no alternative software for performing this step. You must use the official Iso-Seq software. In this step, a "multiple" sequence alignment is performed on each read so that the subreads can be used to do error correction. The resulting file is in fasta format and contains the error corrected single read termed Read of Insert (ROI). 
+This is the very first step in processing raw Iso-Seq data. Currently, there are no alternative software for performing this step. You must use the official Iso-Seq software. In this step, a "multiple" sequence alignment is performed on each read so that the subreads can be used to do error correction. The format for the resulting file has been changing so please check with the PacBio Iso-Seq Github Repo for more information. 
 
 
-**2. Classify**
+**2. FLNC**
 
 This step uses the fasta file from the first step to do several things: remove adapters, remove poly-A tails, and remove artificial concatemers. The end result is a fasta file with the transcript sequence represented from 5' to 3' with no adapters or poly-A tails. It is important to note that this step requires the adapter sequences used during library preparation. In the SMRT Portal (GUI version) software you currently cannot choose the adapter sequences and the official adapater sequences are used by default. However, in the command line version (Tofu), you can supply your own fasta file with adapter sequences. Thus if you used different adapter sequences (i.e. 5' cap selection kits), you will need to run the command line version. 
 
 
-**3. Iterative Clustering for Error correction (ICE)**
+**3. Cluster/Polish**
 
-This step takes the output from step 2 and clusters the transcript sequences by similarity. It then makes a multiple alignment of each cluster and performs error correction using this alignment. This step is optional and if you are interested in allele specific expression/transcript phasing, you should not run this step as it can removed allele specific sequence variation.
-More information can be found here:
- [Iso-Seq ICE](https://github.com/PacificBiosciences/cDNA_primer/wiki/RS_IsoSeq-%28v2.3%29-Tutorial-%232.-Isoform-level-clustering-%28ICE-and-Quiver%29)
+This step takes the FLNC and clusters the transcript sequences by similarity. It then makes a multiple alignment of each cluster and performs error correction using this alignment. This step is optional and if you are interested in allele specific expression/transcript phasing, you should not run this step as it can removed allele specific sequence variation.
 
-**4. GMAP**
+**4. Minimap2/GMAP**
 
-This step can take inputs from either the Classify step or the ICE step. GMAP just maps the transcript sequences onto a genome assembly. You can also use any other mapper/aligner that can deal with long read splice aware mapping. 
+This step can take inputs from either the FLNC reads or the Polished reads. Minimap2/GMAP maps the transcript sequences onto a genome assembly. You can also use any other mapper/aligner that can deal with long read splice aware mapping. Minimap2 is faster than GMAP and has similar accuracy of mapping. They are from the same developer with Minimap2 being the newer tool.
 
 **5. TAMA Collapse**
 
-This step takes a bam/sam file from the transcript mapping and collapses redundant transcripts based on genomic location. The official Iso-Seq pipeline contains a script for this which can be found here:
-[Iso-Seq Collapse](https://github.com/PacificBiosciences/cDNA_primer/wiki/tofu-Tutorial-(optional).-Removing-redundant-transcripts)
+This step takes a bam/sam file from the transcript mapping and collapses redundant transcripts based on genomic location. 
 
-However, it is important to note that under its current implementation, it cannot handle Iso-Seq data from 5' cap selected libraries. 
+TAMA Collapse can handle all Iso-Seq libraries and gives the user much more control over how the collapsing is done. TAMA Collapse can also handle Nanopore transcript sequencing data. 
 
-TAMA Collapse performs this step. It can handle all Iso-Seq libraries and gives the user much more control over how the collapsing is done. 
 TAMA Collapse also provides the following information:
 1. Source information for each predicted feature
 2. Variation calling
