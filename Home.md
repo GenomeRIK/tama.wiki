@@ -64,8 +64,7 @@ Step 5 and 6 is where TAMA jumps in.
 **1. Primary error correction, aka Circular Consensus Sequence (CCS) calling**
 
 This is the very first step in processing raw Iso-Seq data. Currently, there are no alternative software for performing this step. You must use the official Iso-Seq software. In this step, a "multiple" sequence alignment is performed on each read so that the subreads can be used to do error correction. The resulting file is in fasta format and contains the error corrected single read termed Read of Insert (ROI). 
-More information can be found here: 
-[Iso-Seq Primary Error Correction](https://github.com/PacificBiosciences/cDNA_primer/wiki/Understanding-PacBio-transcriptome-data)
+
 
 **2. Classify**
 
