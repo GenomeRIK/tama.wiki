@@ -47,7 +47,7 @@ These goals are achieved through the various steps of Iso-Seq processing:
 
 You can see a visual representation of the pipeline below: 
 
-![Iso-Seq Pipeline](https://github.com/GenomeRIK/tama/blob/master/images/Pipeline2.png)
+![Iso-Seq Pipeline](https://github.com/GenomeRIK/tama/blob/master/images/processing_pipeline.png)
 
 Steps 1-3 must be performed using the Official Iso-Seq software:
 [Iso-Seq Tofu](https://github.com/PacificBiosciences/cDNA_primer)
