@@ -38,12 +38,12 @@ Processing Iso-Seq data is comprised of three main goals:
 
 These goals are achieved through the various steps of Iso-Seq processing:
 
-1. Primary error correction, aka Circular Consensus Sequence (CCS) calling
-2. Classify
-3. Iterative Clustering for Error correction (ICE)
-4. GMAP
-5. Collapse
-6. Merge
+1. Circular Consensus Sequence (CCS) calling
+2. Full Length Non-Chimeric (FLNC) read generation
+3. Cluster/Polish (not necessary)
+4. Minimap2/GMAP mapping to the reference genome assembly
+5. Collapse redundant transcript models
+6. Merge transcriptome annotations
 
 You can see a visual representation of the pipeline below: 
 
