@@ -49,12 +49,8 @@ You can see a visual representation of the pipeline below:
 
 ![Iso-Seq Pipeline](https://github.com/GenomeRIK/tama/blob/master/images/processing_pipeline.png)
 
-Steps 1-3 must be performed using the Official Iso-Seq software:
-[Iso-Seq Tofu](https://github.com/PacificBiosciences/cDNA_primer)
-
-Step 4 is a mapper that is included in the official Iso-Seq package but can be installed separately directly from the developer. 
-
-Step 5 and 6 is where TAMA jumps in.
+The tools for getting CCS, FLNC, and Polished reads are available from the PacBio Iso-Seq github:
+[Iso-Seq Github](https://github.com/PacificBiosciences/IsoSeq)
 
 
 
