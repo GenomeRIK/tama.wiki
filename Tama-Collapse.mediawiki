@@ -287,7 +287,7 @@ Format as follows:
 
 '''prefix_variants.txt'''
 
-This file contains the variants called.
+This file contains the variants called. Variants are only called if 5 or more reads show the variant at a specific locus. If you would like to change the threshold, please make an issue about this in the Github repo.
 Format as follows:
 
   scaffold        position        type    alt_allele      count   cov_count       cluster_list
