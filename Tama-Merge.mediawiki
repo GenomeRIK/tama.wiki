@@ -48,6 +48,10 @@ Default command would look like this:
 
 python tama_merge.py  -f filelist.txt -p merged_annos 
 
+NOTE:
+If you do not see "TAMA Merge has completed successfully!" as the last line of the terminal output, then TAMA Merge has not completed and there are likely issues with the input files. The last lines should show what error occurred. For help interpreting the error, please log and issue on the issues page of this github repository. 
+
+
 Detailed explanation of arguments:
 
 '''-f filelist.txt'''
