@@ -5,12 +5,12 @@ TAMA Merge is a tool that allows you to merge multiple transcriptomes while main
 '''Detailed explanation of TAMA Merge:'''
 
 Are you interested in:
-  1. Combining your Iso-Seq data from different tissue types/library preps into a single transcriptome.
-  2. Comparing your Iso-Seq data to the reference annotation (or short read RNAseq annotation). 
-  3. Combining your Iso-Seq data with a short read RNAseq annotation and with the reference annotation.
-  4. Doing any of the above while still maintaining source information.
-  5. Doing any of the above with the power to define merging parameters.
-  6. Comparing pipelines (use TAMA Merge on annotations made from the same dataset but using different pipelines).
+ 1. Combining your Iso-Seq data from different tissue types/library preps into a single transcriptome.
+ 2. Comparing your Iso-Seq data to the reference annotation (or short read RNAseq annotation). 
+ 3. Combining your Iso-Seq data with a short read RNAseq annotation and with the reference annotation.
+ 4. Doing any of the above while still maintaining source information.
+ 5. Doing any of the above with the power to define merging parameters.
+ 6. Comparing pipelines (use TAMA Merge on annotations made from the same dataset but using different pipelines).
 
 If so, TAMA Merge is probably what you are looking for. 
 
