@@ -62,7 +62,7 @@ The filelist file contains the name of the files you want to merge as well as so
 
 "merge_priority" designates the rank of the information from each source with respect to start site, splice junctions, and end sites. "1" is the highest rank. So in the example above the "capped" transcriptome will have a start site priority over the "no_cap" transcriptome. 
 
-"source_name" is used for the source information files to show where each prediction comes from.  
+"source_name" is used for the source information files to show where each prediction comes from. It will be added as a prefix onto the gene and transcript names when showing the mapping between before merge IDs and after merge IDs. The source names must therefore be unique. 
 
 
 '''-p P        Output prefix'''
