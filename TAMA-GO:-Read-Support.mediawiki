@@ -55,7 +55,7 @@ Ignore duplicate read name warning with -d dup_ok, default is to flag duplicates
 
 '''-mt MT'''
 
-Merge type flag indicates the type of merge file used. Use "-mt cupcake" for cupcake file. Use "-mt filter" for report files produced from tama_remove_polya_models_levels.py or tama_remove_single_read_models_levels.py. Default is TAMA merge output.
+Merge type flag indicates the type of merge file used. Use "-mt tama" for TAMA Merge file or "trans_read.bed" file. Use "-mt cupcake" for cupcake file. Use "-mt filter" for report files produced from tama_remove_polya_models_levels.py or tama_remove_single_read_models_levels.py. Default is TAMA merge output.
 
 
 '''Outputs: '''
