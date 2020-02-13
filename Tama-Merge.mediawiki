@@ -59,14 +59,14 @@ Detailed explanation of arguments:
 The filelist file contains the name of the files you want to merge as well as some additional information. The format for the file should be like this (tab separated, do not include header):
 
   file_name    cap_flag    merge_priority(start,junctions,end)    source_name
-  annotation_capped.bed        capped  1,1,1   cap_lib
-  annotation_nocap.bed        no_cap  2,1,1   nocap_lib
+  annotation_capped.bed        capped  1,1,1   caplib
+  annotation_nocap.bed        no_cap  2,1,1   nocaplib
 
 "cap_flag" can be one of two options "capped" or "no_cap". This represents whether the transcriptome start sites should be trusted or if transcripts should be merged into longer matching transcripts. If "no_cap" is selected for a dataset, the start priority will be placed at last regardless of what is set in the filelist file. 
 
 "merge_priority" designates the rank of the information from each source with respect to start site, splice junctions, and end sites. "1" is the highest rank. So in the example above the "capped" transcriptome will have a start site priority over the "no_cap" transcriptome. 
 
-"source_name" is used for the source information files to show where each prediction comes from. It will be added as a prefix onto the gene and transcript names when showing the mapping between before merge IDs and after merge IDs. The source names must therefore be unique. 
+"source_name" is used for the source information files to show where each prediction comes from. It will be added as a prefix onto the gene and transcript names when showing the mapping between before merge IDs and after merge IDs. The source names must therefore be unique. Also do not use underscores in the source names as TAMA uses underscores as name delimiters.
 
 
 '''-p P        Output prefix'''
