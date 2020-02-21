@@ -66,6 +66,12 @@ If you used a newer version of bedtools in the first step it may look like this:
   >G1;G1.1(+):F1:132:719:45:239:195:M
   >G1;G1.1(+):F3:2:64:1:20:20:F
 
+
+Note that the next step of Blastp can take a very long time to run. I recommend splitting the AA fasta file into smaller files to run in parallel. You can split using the tama_fasta_splitter.py tool. For more information: https://github.com/GenomeRIK/tama/wiki/TAMA-GO:-Split-Files
+
+After running Blastp on the individual split fasta files you can then just concatenate all the Blastp result files before running the next step.
+
+
 ===3. Blasting the amino acid sequences against the Uniprot/Uniref protein database===
 
 
