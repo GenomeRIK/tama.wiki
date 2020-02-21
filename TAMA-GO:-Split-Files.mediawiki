@@ -18,7 +18,7 @@ python tama_mapped_sam_splitter.py sam_file num_output output_prefix
 ''output_prefix'' - This prefix will be used for the output files along with the number of the split file.
 
 
-
+''''
 
 
 
