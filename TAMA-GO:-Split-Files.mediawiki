@@ -20,6 +20,8 @@ python tama_mapped_sam_splitter.py sam_file num_output output_prefix
 
 
 
+
+
 '''tama_fasta_splitter.py'''
 
 To split the ORF amino acid sequence fasta files before running BlastP for the ORF/NMD pipeline use tama_fasta_splitter.py.
