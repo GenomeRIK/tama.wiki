@@ -56,7 +56,7 @@ Percent poly-A threshold (default of 75.0). If the model has a genomic poly-A st
 
 '''-l L'''
 
-Level of removal (gene or transcript level). This determines under what conditions to remove a transcript model. Default is gene level. Gene level means it will only remove genes with only one transcript which shows genomic poly-A. Thus if a gene has multiple transcripts not of its transcript models will not be removed even if one or more transcripts have genomic poly-A. Transcript level means any transcript with genomic poly-A will be removed. The reason for removing on gene level is that there could be genes with real genomic poly-A such as processed pseudogenes. 
+Level of removal (gene or transcript level). This determines under what conditions to remove a transcript model. Default is gene level. Gene level means it will only remove genes with only one transcript which shows genomic poly-A. Thus if a gene has multiple transcripts none of its transcript models will not be removed even if one or more transcripts have genomic poly-A. Transcript level means any transcript with genomic poly-A will be removed. The reason for removing on gene level is that there could be genes with real genomic poly-A such as processed pseudogenes. 
 
 '''-a A'''
 
