@@ -31,6 +31,7 @@ The filelist file contains the name of the files from which you want to pull rea
   2       source_file_2.txt     trans_read
 
 Note: Do not include the header "source_name    source_file    file_type" in the filelist file. 
+
 Note: Do not use underscores in the source names as underscores will be used as name delimiters in the output.
 
 File types accepted are "cluster", "trans_read", and "read_support". 
