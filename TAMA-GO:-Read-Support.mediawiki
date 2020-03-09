@@ -43,7 +43,7 @@ Use "read_support" for getting the read support of each transcript model generat
 
 '''-m M'''
 
-The mergefile can be the "trans_read.bed" from TAMA Collapse, the "merge.txt" file from TAMA Merge, the report file from tama_remove_polya_models_levels.py or tama_remove_single_read_models_levels.py, or the "group.txt" fole from running Cupcake Collapse. If you want to generate a read support file for a file that is not the product of merging (ie TAMA Collapse run on mapped FLNC), you can use "no_merge" here to indicate there is no merge file. Note that this means there can only be one file in the filelist file. 
+The mergefile can be the "trans_read.bed" from TAMA Collapse, the "merge.txt" file from TAMA Merge, the report file from tama_remove_polya_models_levels.py or tama_remove_single_read_models_levels.py, or the "group.txt" file from running Cupcake Collapse. If you want to generate a read support file for a file that is not the product of merging (ie TAMA Collapse run on mapped FLNC), you can use "no_merge" here to indicate there is no merge file. Note that this means there can only be one file in the filelist file. 
 
 '''-o O'''
 
