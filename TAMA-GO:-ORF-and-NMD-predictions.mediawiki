@@ -150,7 +150,7 @@ orf - The output file from the previous step
 
 bed - The bed annotation file that you started with in this pipeline
 
-fasta - The transcript fasta file from the first step
+fasta - The transcript input fasta file from the first step (the input fasta)
 
 outfile - The output bed file with CDS regions
 
