@@ -223,3 +223,7 @@ missing - This indicates that there were missing nucleotides in the genome assem
 
 This indicates the frame of the ORF with respect to the start of the transcript. 
 
+
+If you used an Ensembl CDS peptide sequence database you can make the Ensembl ID's the primary ID's using "tama_format_id_filter.py". Instructions for use can be found here:
+https://github.com/GenomeRIK/tama/wiki/TAMA-GO:-Formatting
+
