@@ -134,7 +134,8 @@ If you did a BlastP on an Ensembl CDS peptide sequence database, you can add "-f
 
 Example:
 
-python tama_orf_blastp_parser.py -b ${blastp} -o ${outfile} -f ensembl
+'''python tama_orf_blastp_parser.py -b ${blastp} -o ${outfile} -f ensembl'''
+
 
 
 The output should look like this:
