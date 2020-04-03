@@ -104,11 +104,14 @@ Default run is for a TAMA Merge output where the "-s" option was used to pull pu
 You can also use this for a special type of ORF/NMD run where you Blastp to a reference annotation CDS peptide file to get a comparison between species. 
 
 Example:
+
 '''python tama_format_id_filter.py -b bed_file -o output_file -s ensembl_orf'''
+
 
 And if you want to filter for only models that match:
 
 '''python tama_format_id_filter.py -b bed_file -o output_file -s ensembl_orf -f only_match'''
+
 
 You can also use this to re-arrange the ID line in a BED12 file. For instance if you want to re-arrange subfields 1,2,3 to make it 2,1,3 and the subfield delimiters are ";" and "," you would use:
 
