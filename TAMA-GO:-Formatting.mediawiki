@@ -71,3 +71,44 @@ USAGE:
 ''output_file'' - The name that you want the output file to be called. 
 
 
+--------------------------------------------------------------------------------
+
+'''tama_format_id_filter.py'''
+
+To re-arrange the ID line (4th column) in the bed12 file. Usually used for making the public annotation ID's the primary ID's after using TAMA Merge to match project transcriptome annotations to public annotations (when using the -s command)
+
+USAGE: 
+
+'''python tama_format_id_filter.py -b bed_file -o output_file'''
+
+''bed_file'' - This is the main annotation output file from either TAMA Merge or the TAMA ORF/NMD pipeline.
+
+''output_file'' - The name that you want the output file to be called. 
+
+
+optional arguments:
+  -h, --help  show this help message and exit
+  -b B        bed file (required)
+  -o O        Output file name (required)
+  -f F        Filter level (default "none", use "only_match" to only include
+              models with a match)
+  -s S        Sub-field management method (default "ensembl_merge" for
+              restructuring sub-fields from Ensembl ID, use "custom" to define
+              sub-field shuffling)
+  -r R        Sub-field reshuffle parameter (default "none")
+  -d D        Sub-field reshuffle delimiters (default ";")
+
+
+Default run is for a TAMA Merge output where the "-s" option was used to pull public annotation ID's. 
+
+You can also use this for a special type of ORF/NMD run where you Blastp to a reference annotation CDS peptide file to get a comparison between species. 
+
+Example:
+'''python tama_format_id_filter.py -b bed_file -o output_file -s ensembl_orf'''
+
+And if you want to filter for only models that match:
+'''python tama_format_id_filter.py -b bed_file -o output_file -s ensembl_orf -f only_match'''
+
+You can also use this to re-arrange the ID line in a BED12 file. For instance if you want to re-arrange subfields 1,2,3 to make it 2,1,3 and the subfield delimiters are ";" and "," you would use:
+'''python tama_format_id_filter.py -b bed_file -o output_file -s custom -r 2,1,3 -d ";," '''
+
