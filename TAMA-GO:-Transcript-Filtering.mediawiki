@@ -177,3 +177,47 @@ This is a report file which shows the mapping of gene and transcript ID's from t
   old_gene_id     old_trans_id    source_line     num_reads       new_gene_id     new_trans_id    num_exons
   G1      G1.1    a,b     6       G1      G1.1    1
   G1      G1.2    b       6       G1      removed_transcript      1
+
+
+
+-------------------------------------------------------------------------------------
+
+
+
+'''tama_filter_primary_transcripts_orf.py'''
+
+To keep only 1 representative transcript model per gene model based on ORF predictions. This needs the output BED12 file from the ORF/NMD pipeline. 
+
+usage: tama_filter_primary_transcripts_orf.py [-h] [-b B] [-o O] 
+
+optional arguments:
+  -h, --help  show this help message and exit
+  -b B        Annotation bed file
+  -o O        Output file name
+
+Default command would look like this: 
+
+python tama_filter_primary_transcripts_orf.py -b input.bed  -o output.bed
+
+Detailed explanation of arguments:
+
+'''-b B'''
+
+The bed file is the annotation bed file that is the main output of the TAMA ORF/NMD Pipeline.
+
+'''-o O'''
+
+This is the output file name. 
+
+
+'''Outputs: '''
+
+  annotation.bed
+
+
+Detailed explanation:
+
+'''annotation.bed'''
+
+This is filtered annotation file in bed12 format. 
+
