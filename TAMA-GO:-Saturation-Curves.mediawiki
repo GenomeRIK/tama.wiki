@@ -30,6 +30,7 @@ The readsupport file is the output file from running tama_read_support_levels.py
 '''-b B'''
 
 Bin size for read counts.
+
 '''-o O'''
 
 This is the output file name. 
