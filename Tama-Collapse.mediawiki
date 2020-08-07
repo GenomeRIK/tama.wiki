@@ -156,6 +156,14 @@ This is the Threshold for the number of errors that is allowed to occur on each 
 
 This argument refers to the LDE output file. It allows you to change the symbol used to represent matches in the sj_error_simple field of the prefix_local_density_error.txt file.  
 
+'''-rm RM    Run mode allows you to use original or low_mem mode, default is original'''
+
+This argument is used to change the run mode. Using "original" will give you the original run algorithm. Using "low_mem" will use the new low memory run algorithm. The results will be the same except low_mem mode does not do variant calling an does not handle multi-mapped reads. 
+
+'''-vc VC    Variation covwerage threshold: Default 5 reads'''
+
+This argument is used to define the read coverage threshold for variant calling. 
+
 '''Outputs:'''
 
   prefix.bed
