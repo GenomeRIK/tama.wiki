@@ -158,7 +158,7 @@ This argument refers to the LDE output file. It allows you to change the symbol 
 
 '''-rm RM    Run mode allows you to use original or low_mem mode, default is original'''
 
-This argument is used to change the run mode. Using "original" will give you the original run algorithm. Using "low_mem" will use the new low memory run algorithm. The results will be the same except low_mem mode does not do variant calling an does not handle multi-mapped reads. 
+This argument is used to change the run mode. Using "original" will give you the original run algorithm. Using "low_mem" will use the new low memory run algorithm. The results will be the same except low_mem mode does not do variant calling and does not handle multi-mapped reads. 
 
 '''-vc VC    Variation covwerage threshold: Default 5 reads'''
 
