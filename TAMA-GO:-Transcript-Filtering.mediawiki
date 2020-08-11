@@ -231,7 +231,7 @@ This is filtered annotation file in bed12 format.
 
 Remove transcript models that may be fragments of longer transcript models in the same annotation. This tool requires a bed12 file annotation as input. 
 
-usage: tama_remove_fragment_models.py [-h] [-b B] [-o O] 
+usage: tama_remove_fragment_models.py [-h] [-f F] [-o O] [-m M] [-e E] [-s S]  
 optional arguments:
   -h, --help  show this help message and exit
   -f F        Bed file
