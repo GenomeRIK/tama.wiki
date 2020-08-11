@@ -221,3 +221,63 @@ Detailed explanation:
 
 This is filtered annotation file in bed12 format. 
 
+
+
+-------------------------------------------------------------------------------------
+
+
+
+'''tama_remove_fragment_models.py'''
+
+Remove transcript models that may be fragments of longer transcript models in the same annotation. This tool requires a bed12 file annotation as input. 
+
+usage: tama_remove_fragment_models.py [-h] [-b B] [-o O] 
+optional arguments:
+  -h, --help  show this help message and exit
+  -f F        Bed file
+  -o O        Output file prefix
+  -m M        Exon ends threshold/ splice junction threshold (Default is 10)
+  -e E        Trans ends wobble threshold (Default is 500)
+  -s S        Single exon overlap percent threshold (Default is 20 percent)
+
+Default command would look like this: 
+
+python tama_remove_fragment_models.py -f input.bed  -o output_prefix 
+
+Detailed explanation of arguments:
+
+'''-f F'''
+
+The bed file is the annotation bed12 file. Could be the output from TAMA Collapse, TAMA Merge, or TAMA ORF/NMD pipeline.
+
+'''-o O'''
+
+This is the output prefix for generating output files. 
+
+'''-m M'''
+
+This is the splice junction wobble threshold for matching fragments to longer models.  Default is 10. 
+
+'''-e E'''
+
+This is the transcript ends wobble threshold for matching fragments to longer models. For instance if the fragment actually extends 100bp past the longer model, if the threshold is 200bp then the fragment model will be absorbed into the longer model (longer on the other end) and the longer end from the short model will be used for the final model. Basically just make the model as long as possible given the evidence. Default is 500.
+
+'''-s S'''
+
+Single exon overlap percent threshold (Default is 20 percent). When matching multiple single exon transcript models this overlap threshold is used to label as a match or not match. 
+
+'''Outputs: '''
+
+  prefix.bed
+  prefix_discarded.txt
+
+
+Detailed explanation:
+
+'''prefix.bed'''
+
+This is filtered annotation file in bed12 format. 
+
+'''prefix_discarded.txt'''
+
+This is a bed12 file with all the shorter models which were discarded. 
