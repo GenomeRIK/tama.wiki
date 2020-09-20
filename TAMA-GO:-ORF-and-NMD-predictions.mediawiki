@@ -211,6 +211,8 @@ no_orf - No ORF predicted.
 
 '''nmd_flag -> prot_ok'''
 
+This flag is just to identify potential for NMD but does not give information on protein coding potential.
+
 Possible flags include:
 
 prot_ok - Looks like a protein coding transcript, not an NMD.
