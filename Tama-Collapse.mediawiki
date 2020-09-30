@@ -301,8 +301,8 @@ Format as follows:
 This file contains the variants called. Variants are only called if 5 or more reads show the variant at a specific locus. If you would like to change the threshold, please make an issue about this in the Github repo.
 Format as follows:
 
-  scaffold        position        type    alt_allele      count   cov_count       cluster_list
-  1       95526   M       C       6       6       15_25_c79384/2/691,15_25_c28659/2/1191,1_14_c66511/2/1198,1_14_c44191/1/1461,1_14_c60980/2/1887,1_14_c76490/1/1662
+scaffold        position        type    ref_allele      alt_allele      count   cov_count       cluster_list
+chr1    185033  M       A       G       5       7       m64014_190506_005857/12584810/ccs,m64014_190506_005857/178390623/ccs,m64014_190506_005857/172231190/ccs,m64014_190506_005857/162989844/ccs,m64014_190506_005857/130744625/ccs
 
 '''prefix_local_density_error.txt'''
 
