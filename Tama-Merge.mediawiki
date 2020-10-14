@@ -43,6 +43,7 @@ optional arguments:
   -z Z        3 prime threshold (Default is 10)
   -d D        Flag for merging duplicate transcript groups (default no_merge quits when duplicates are found, merge_dup will merge duplicates)
   -s S        Use gene and transcript ID from a merge source. Specify source name from filelist file here.
+  -cds CDS    Use CDS from a merge source. Specify source name from filelist file here.
 
 Default command would look like this: 
 
@@ -95,7 +96,11 @@ Either no_merge (default) or merge_dup. This gives you the choice to merge dupli
 
 '''-s S        Use gene and transcript ID from a merge source. Specify source name from filelist file here '''
 
-Use this parameter if you want to carry over the gene and transcript ID's from one of the merge sources into the merged annotation. For instance, if you are merging an Iso-Seq annotation with a public annotation, you can pull the gene and transcript ID's from the public annotation and have them represented in the merged annotation. The source ID's will be extensions in the ID field (ie G1;G1.1;ENSG00000139618;ENST00000380152).
+Use this parameter if you want to carry over the gene and transcript ID's from one of the merge sources into the merged annotation. For instance, if you are merging an Iso-Seq annotation with a public annotation, you can pull the gene and transcript ID's from the public annotation and have them represented in the merged annotation. The source ID's will be extensions in the ID field (ie G1;G1.1;ENSG00000139618;ENST00000380152). Example usage is "-s ensembl" for multiple use commas to separate "-s ensembl,refseq".
+
+'''-cds CDS        Use CDS from a merge source. Specify source name from filelist file here. '''
+
+Use this parameter if you want to carry over the CDS predictions from one or more of the merge sources into the merged annotation. Example usage is "-cds ensembl" for multiple use commas to separate "-cds ensembl,refseq".
 
 '''Outputs: '''
 
