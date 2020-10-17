@@ -86,7 +86,7 @@ uniref - Uniref/Uniprot fasta file
 
 orf - ORF fasta file from previous step
 
-Note: This parameter "-num_threads 16" specifies using 16 threads. Please adjust for your system. 
+Note: This parameter "-num_threads 16" specifies using 16 threads. Please adjust for your system. Also make sure to use the default output.
 
 The individual hit entries in the output file should look like this:
 
