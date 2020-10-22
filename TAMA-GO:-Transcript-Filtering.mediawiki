@@ -231,7 +231,7 @@ This is filtered annotation file in bed12 format.
 
 Remove transcript models that may be fragments of longer transcript models in the same annotation. This tool requires a bed12 file annotation as input. 
 
-usage: tama_remove_fragment_models.py [-h] [-f F] [-o O] [-m M] [-e E] [-s S]  
+usage: tama_remove_fragment_models.py [-h] [-f F] [-o O] [-m M] [-e E] [-s S]   [-id ID]
 optional arguments:
   -h, --help  show this help message and exit
   -f F        Bed file
@@ -239,6 +239,7 @@ optional arguments:
   -m M        Exon ends threshold/ splice junction threshold (Default is 10)
   -e E        Trans ends wobble threshold (Default is 500)
   -s S        Single exon overlap percent threshold (Default is 20 percent)
+  -id ID      Use original ID line original_id (Default is tama_id line based on gene_id;transcript_id structure
 
 Default command would look like this: 
 
@@ -265,6 +266,10 @@ This is the transcript ends wobble threshold for matching fragments to longer mo
 '''-s S'''
 
 Single exon overlap percent threshold (Default is 20 percent). When matching multiple single exon transcript models this overlap threshold is used to label as a match or not match. 
+
+'''-id ID'''
+
+Use original ID line original_id (Default is tama_id line based on gene_id;transcript_id structure.
 
 '''Outputs: '''
 
