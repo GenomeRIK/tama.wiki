@@ -231,7 +231,7 @@ This is filtered annotation file in bed12 format.
 
 Remove transcript models that may be fragments of longer transcript models in the same annotation. This tool requires a bed12 file annotation as input. 
 
-usage: tama_remove_fragment_models.py [-h] [-f F] [-o O] [-m M] [-e E] [-s S]   [-id ID]
+usage: tama_remove_fragment_models.py [-h] [-f F] [-o O] [-m M] [-e E] [-s S] [-id ID] [-cds CDS]
 optional arguments:
   -h, --help  show this help message and exit
   -f F        Bed file
@@ -240,6 +240,7 @@ optional arguments:
   -e E        Trans ends wobble threshold (Default is 500)
   -s S        Single exon overlap percent threshold (Default is 20 percent)
   -id ID      Use original ID line original_id (Default is tama_id line based on gene_id;transcript_id structure
+  -cds CDS      Pull CDS option. Default is tama_cds where CDS regions matching TSS and TTS are ignored if another CDS is found. Use longest_cds to pick the longest CDS
 
 Default command would look like this: 
 
@@ -270,6 +271,10 @@ Single exon overlap percent threshold (Default is 20 percent). When matching mul
 '''-id ID'''
 
 Use original ID line original_id (Default is tama_id line based on gene_id;transcript_id structure.
+
+'''-cds CDS'''
+
+Pull CDS option. Default is tama_cds where CDS regions matching TSS and TTS are ignored if another CDS is found. Use longest_cds to pick the longest CDS.
 
 '''Outputs: '''
 
