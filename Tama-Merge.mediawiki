@@ -76,7 +76,7 @@ The output prefix is the prefix that will be sued to name the output files.
 
 '''-e E        Collapse exon ends flag: common_ends or longest_ends'''
 
-The collapse exon ends flag is used to determine whether an exon end feature should be chosen based on how common it is (common_ends) or if it makes the longest exon (longest_ends). Default is common_ends. 
+The collapse exon ends flag is used to determine whether an exon end feature should be chosen based on how common it is (common_ends) or if it makes the longest exon (longest_ends). Default is common_ends. Common ends means the most abundant exon end as voted by all reads being collapsed into a single transcript model.
 
 '''-a A        5 prime threshold'''
 
