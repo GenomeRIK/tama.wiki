@@ -2,6 +2,8 @@
 
 This is a set of tools to convert between different file formats. Please note that due to format flexibility these tools may not always work for your specific file. The GTF and GFF file formats have a lot of flexibility which means it is virtually impossible to have a universal GTF/GFF convertor. Please check the converted files to see that they are correct before proceeding with any downstream processing.  
 
+Note: Errors outputs pertaining to CDS information is ok and just showing you possible issues with the input files. The converted fille will still be generated. 
+
 '''tama_convert_bed_gtf_ensembl_no_cds.py'''
 
 To convert a TAMA bed12 file into Ensembl GTF format without CDS represented use tama_read_support_collapse_cluster.py.
