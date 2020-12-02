@@ -60,6 +60,21 @@ USAGE:
 
 --------------------------------------------------------------------------------
 
+
+'''tama_format_gtf_to_bed12_ncbi.py'''
+
+To convert a NCBI GTF file into bed12 format use tama_format_gtf_to_bed12_ncbi.py. 
+
+USAGE: 
+
+'''python tama_format_gtf_to_bed12_ncbi.py gtf_file output_file'''
+
+''gtf_file'' - This is the GTF file from an Ensembl annotation.
+
+''output_file'' - The name that you want the output file to be called. 
+
+--------------------------------------------------------------------------------
+
 '''tama_format_gtf_to_bed12_stringtie.py'''
 
 To convert a stringtie/cufflinks GTF file into bed12 format use tama_format_gtf_to_bed12_stringtie.py. 
