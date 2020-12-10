@@ -150,7 +150,7 @@ This is the Threshold for the number of errors that is allowed to occur on each 
 
 '''-ses SES    Simple error symbol. Use this to pick the symbol used to represent matches in the simple error string for LDE output.'''
 
-'''-b BAM    Use sorted BAM input instead of SAM. To enable this use this parameter "-b BAM". Default is SAM input.'''
+'''-b BAM    Use sorted BAM input instead of SAM. To enable this use this parameter "-b BAM". Default is SAM input. If you use a BAM input you must have pysam installed. SAM input runs do not require pysam.'''
 
 '''-log LOG    Turns on/off output of collapsing process. (default on, use log_off to turn off)'''
 
