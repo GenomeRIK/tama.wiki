@@ -13,6 +13,7 @@ Make sure to supply the full path to the scripts when running or add the path to
 You will need: 
 1. Python 2
 2. Biopython module
+3. Pysam if you want to use BAM instead of SAM as the input to TAMA Collapse
 
 See here for links to manuals for specific tools:
 
