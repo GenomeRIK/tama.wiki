@@ -168,6 +168,10 @@ outfile - The output bed file with CDS regions
 
 Including the stop codon in the CDS region is a convention that both UCSC and NCBI use. However, the default for TAMA is to exclude the stop codon since it does not convert into an amino acid and would thus trip up tools that do codon translation. 
 
+ -d SJ dist threshold
+
+Distance from last splice junction to call NMD (default 50bp).
+
 ==Explanation of Output:==
 
 The output of step 5 is a bed file with CDS regions defined by column 7 and 8. Column 7 is the start of the CDS region and column 8 is the end. The 4th column contains the gene ID and transcript ID along with additional information. 
