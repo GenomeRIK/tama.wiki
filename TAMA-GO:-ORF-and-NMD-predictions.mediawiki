@@ -168,7 +168,7 @@ outfile - The output bed file with CDS regions
 
 Including the stop codon in the CDS region is a convention that both UCSC and NCBI use. However, the default for TAMA is to exclude the stop codon since it does not convert into an amino acid and would thus trip up tools that do codon translation. 
 
- -d SJ dist threshold
+ -d SJ_dist_threshold
 
 Distance from last splice junction to call NMD (default 50bp).
 
