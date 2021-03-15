@@ -69,7 +69,7 @@ arguments:
   -log LOG    Turns off long log output of collapsing process. (default on, use log_off to turn off)
   -v   V      Prints out version date and exits.
   -rm  RM     Run mode allows you to use original or low_mem mode, default is original
-  -vc  VC     Variation covwerage threshold: Default 5 reads
+  -vc  VC     Variation coverage threshold: Default 5 reads
 
 Default command would look like this:
 
