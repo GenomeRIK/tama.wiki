@@ -3,7 +3,7 @@ This is the manual for running the ORF and NMD prediction pipelines.
 
 This manual assumes that you have run TAMA Collapse or TAMA Merge and now have a bed file in their respective formats.
 
-If you are starting with a GTF/GFF file or a BED12 file that is formatted differently from the TAMA Collapse output, then please see the format convertor tools in TAMA-GO to convert into TAMA BED12 format before running this pipeline. 
+NOTE: If you are starting with a GTF/GFF file or a BED12 file that is formatted differently from the TAMA Collapse output, then please see the format convertor tools in TAMA-GO to convert into TAMA BED12 format before running this pipeline. 
 
 ==Other software and data required for this pipeline:==
 
