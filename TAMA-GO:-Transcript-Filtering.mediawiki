@@ -109,7 +109,7 @@ This is a bed12 file of all the removed transcript models.
 
 '''tama_remove_single_read_models_levels.py'''
 
-To remove transcript models with only single read support or only single source support use tama_remove_polya_models_levels.py. This tool allows you to remove singleton models which may be transcriptional noise, genomic contamination, or PCR artifacts. 
+To remove transcript models with only single read support or only single source support use tama_remove_polya_models_levels.py. This tool allows you to remove models based on read support which may be transcriptional noise, genomic contamination, or PCR artifacts. 
 
 usage: tama_remove_single_read_models_levels.py [-h] [-b B] [-r R] [-o O] [-l L] [-k K] [-s S]
 
