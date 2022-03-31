@@ -45,6 +45,7 @@ optional arguments:
   -h, --help  show this help message and exit
   -f F        FLNC fasta file
   -p P        Prefix for output file
+  -m M        Minimum read length to keep (default is 200)
 
 
 Default command would look like this: 
@@ -66,6 +67,8 @@ This is the prefix used for the file naming of all the output files.
 
   prefix.fa
   prefix_polya_flnc_report.txt
+  prefix_discarded_reads.txt
+  prefix_summary.txt
 
 Detailed explanation:
 
