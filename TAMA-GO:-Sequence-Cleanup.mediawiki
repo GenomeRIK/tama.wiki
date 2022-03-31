@@ -62,6 +62,9 @@ The FLNC fasta file is the output from running IsoSeq3 Refine and then the BAM t
 
 This is the prefix used for the file naming of all the output files. 
 
+'''-m M'''
+
+This is the minimum read length to keep after poly-A trimming. Default is 200bp.
 
 '''Outputs: '''
 
@@ -84,3 +87,13 @@ This is a report file showing a table of the number of sequences with different 
   0       40676
   1       46986
   2       63718
+
+'''prefix_discarded_reads.txt'''
+
+This is a report file showing a fasta of the reads that were discarded and also giving a reason why.
+
+
+
+'''prefix_summary.txt'''
+
+This is a report file showing a summary of some of the characteristics of the reads. 
