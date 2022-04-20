@@ -87,6 +87,19 @@ USAGE:
 
 ''output_file'' - The name that you want the output file to be called. 
 
+--------------------------------------------------------------------------------
+
+'''tama_format_gff_to_bed12_liftoff.py'''
+
+To convert a Liftoff GFF3 file into bed12 format use tama_format_gff_to_bed12_liftoff.py. 
+
+USAGE: 
+
+'''python tama_format_gff_to_bed12_liftoff.py gff_file output_file'''
+
+''gt=ff_file'' - This is the GFF3 file from Liftoff.
+
+''output_file'' - The name that you want the output file to be called. 
 
 --------------------------------------------------------------------------------
 
