@@ -19,7 +19,7 @@ optional arguments:
   -p P        Percent poly-A threshold (default of 75.0)
   -l L        Level of removal (gene or transcript level)(default is gene level)
   -a A        Remove all models with Poly-A (all_polya or singleton_polya)(default is singleton_polya)
-  -k K        Keep all multi-exon models (keep_multi or remove_multi)(default is remove_multi)
+  -k K        Keep all multi-exon models (keep_multi or remove_multi)(default is keep_multi)
 
 
 Default command would look like this: 
