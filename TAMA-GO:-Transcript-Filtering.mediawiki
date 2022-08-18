@@ -151,7 +151,7 @@ Level of removal (gene or transcript level). Gene level will only remove genes w
 
 '''-k K'''
 
-Keep all multi-exon models (keep_multi or remove_multi)(default is remove_multi). "remove_multi" will allow the tool to remove multiple exon transcript models if they have only a single read support. "keep_multi" will keep all multiple exon transcript models regardless of the number of supporting reads. 
+Keep all multi-exon models (keep_multi or remove_multi)(default is keep_multi). "remove_multi" will allow the tool to remove multiple exon transcript models if they have only a single read support. "keep_multi" will keep all multiple exon transcript models regardless of the number of supporting reads. 
 
 '''-s S'''
 
